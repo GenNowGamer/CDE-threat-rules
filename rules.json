@@ -1,6 +1,6 @@
 {
     "rulesVersion":  "1.4.3",
-    "updatedUtc":  "2026-11-11T17:59:05Z",
+    "updatedUtc":  "2026-11-20T05:16:48Z",
     "hashes":  [
                    {
                        "sha256":  "8FE311958508D074A16D746BDF65C6493CFC1C4E3FD5EF22FA567312BAE16E95",
@@ -41511,6 +41511,72 @@
 
                                                    ]
                        },
+    "defenderExclusionPolicies":  {
+                                      "enabled":  true,
+                                      "suspiciousPathRegex":  [
+                                                                  "\\\\temp\\\\",
+                                                                  "\\\\appdata\\\\",
+                                                                  "\\\\users\\\\public\\\\",
+                                                                  "\\\\programdata\\\\",
+                                                                  "^[a-z]:\\\\?$"
+                                                              ],
+                                      "suspiciousExtensionRegex":  [
+                                                                       "^\\.?(exe|dll|bat|cmd|ps1|js|vbs|scr)$"
+                                                                   ],
+                                      "allowlistedExclusions":  [
+
+                                                                ]
+                                  },
+    "ransomwareTamperPolicies":  {
+                                     "enabled":  true,
+                                     "requireVssRunning":  false,
+                                     "checkWinRe":  true,
+                                     "checkBackupServices":  [
+                                                                 "VSS",
+                                                                 "swprv",
+                                                                 "wbengine"
+                                                             ],
+                                     "highSeverityWhenMultiple":  true
+                                 },
+    "driverFilterPolicies":  {
+                                 "enabled":  true,
+                                 "unsignedAlert":  true,
+                                 "knownBadNames":  [
+
+                                                   ],
+                                 "allowlistedPublishers":  [
+                                                               "Microsoft Corporation",
+                                                               "Microsoft Windows",
+                                                               "Microsoft Windows Hardware Compatibility Publisher"
+                                                           ],
+                                 "allowlistedFilterNames":  [
+                                                                "WdFilter",
+                                                                "luafv",
+                                                                "npsvctrig",
+                                                                "FileInfo",
+                                                                "Wof",
+                                                                "storqosflt",
+                                                                "wcifs",
+                                                                "FileCrypt",
+                                                                "bindflt",
+                                                                "CldFlt",
+                                                                "PrjFlt",
+                                                                "bfs",
+                                                                "gameflt",
+                                                                "UCPD",
+                                                                "UnionFS",
+                                                                "EhStorClass",
+                                                                "fvevol",
+                                                                "partmgr",
+                                                                "volsnap",
+                                                                "iorate",
+                                                                "rdyboost",
+                                                                "applockerfltr",
+                                                                "mbamchameleon",
+                                                                "MBAMFarflt",
+                                                                "MBAMProtection"
+                                                            ]
+                             },
     "patterns":  {
                      "malware":  [
                                      "(^|[^a-z])mimikatz([^a-z]|$)",

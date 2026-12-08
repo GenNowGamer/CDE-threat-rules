@@ -1,6 +1,6 @@
 {
     "rulesVersion":  "1.4.3",
-    "updatedUtc":  "2026-12-08T19:40:12Z",
+    "updatedUtc":  "2026-12-08T20:00:10Z",
     "hashes":  [
                    {
                        "sha256":  "FEC6EB7B2FADF07DAAA2DE517F154E717A972ADFC84060AE50C5D865A913CA27",
@@ -32387,6 +32387,14 @@
                        "source":  "MalwareBazaar"
                    },
                    {
+                       "sha256":  "8B0832F873F3DF2E67833CA9C23206C84FB47DB150513A0B22EC4BA9E76851FF",
+                       "family":  "FormBook",
+                       "severity":  "Critical",
+                       "class":  "virus",
+                       "evidence":  "MalwareBazaar IOC: FormBook. First seen: 2026-12-08 14:47:07 UTC.",
+                       "source":  "MalwareBazaar"
+                   },
+                   {
                        "sha256":  "B97118ED3953AA3346564C32F980AB0849507B65A77436EB15E21CFBE41EE863",
                        "family":  "FormBook",
                        "severity":  "Critical",
@@ -40248,14 +40256,6 @@
                        "severity":  "Critical",
                        "class":  "virus",
                        "evidence":  "MalwareBazaar IOC: FormBook. First seen: 2026-10-14 15:06:43 UTC.",
-                       "source":  "MalwareBazaar"
-                   },
-                   {
-                       "sha256":  "C833398E0502BD2CCC6EFCDE8B93757C34C8AB9B857D01461FC46ABE1E8E4580",
-                       "family":  "FormBook",
-                       "severity":  "Critical",
-                       "class":  "virus",
-                       "evidence":  "MalwareBazaar IOC: FormBook. First seen: 2026-10-14 15:06:38 UTC.",
                        "source":  "MalwareBazaar"
                    },
                    {

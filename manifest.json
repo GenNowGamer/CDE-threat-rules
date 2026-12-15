@@ -1,14 +1,14 @@
 {
     "schema":  1,
-    "defsVersion":  "2026.12.15.2",
+    "defsVersion":  "2026.12.15.3",
     "rulesVersion":  "1.4.3",
-    "createdUtc":  "2026-12-15T18:04:33Z",
+    "createdUtc":  "2026-12-15T18:16:41Z",
     "minClientSchema":  1,
     "files":  [
                   {
                       "name":  "rules.json",
-                      "sha256":  "f57f9638aa23e50fd0702d1eac9d26ed95119c3788bc7fb7532d14d9ea855f67",
-                      "size":  4604514
+                      "sha256":  "b83b0c6fe051ef1366b48dc884f4bfa3a135da7f7020c904a66897c2df168db5",
+                      "size":  4654622
                   }
               ]
 }

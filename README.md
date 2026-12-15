@@ -21,4 +21,11 @@ Threat intelligence rules, policy configuration, and hash IOCs for Core Diagnost
 
 ## Updates
 
-Updates can be fetched directly by clients using `Update-CstRulesFromGitHub.ps1` or updated by developers using `Update-CstHashIOCs.ps1` with automated schema validation.
+Definitions are published as **signed, versioned releases** (tags named `defs-YYYY.MM.DD.N`). Each release contains:
+- `rules.json` - the rules and hash IOCs
+- `manifest.json` - version plus SHA-256 and size of every file
+- `manifest.json.sig` - RSA signature over `manifest.json`
+
+Clients (`Update-CstRulesFromGitHub.ps1`) download the **latest release**, not the `main` branch, and reject anything with a missing or invalid signature, a hash mismatch, or an older version. The previous 3 versions are kept locally for rollback (`-Rollback`). Offline updates use the same check via `-OfflinePath <folder>`.
+
+Developers publish with `Update-CstHashIOCs.ps1` (or `Publish-CstDefinitions.ps1`); the private signing key is never stored in this repository.

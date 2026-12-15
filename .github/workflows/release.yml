@@ -1,0 +1,39 @@
+name: Publish signed definitions release
+
+on:
+  push:
+    tags:
+      - 'defs-*'
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Verify manifest matches files
+        run: |
+          set -e
+          test -f manifest.json && test -f manifest.json.sig && test -f rules.json
+          expected=$(jq -r '.files[] | select(.name=="rules.json") | .sha256' manifest.json)
+          actual=$(sha256sum rules.json | cut -d' ' -f1)
+          size_expected=$(jq -r '.files[] | select(.name=="rules.json") | .size' manifest.json)
+          size_actual=$(stat -c%s rules.json)
+          version=$(jq -r '.defsVersion' manifest.json)
+          echo "manifest version: $version"
+          [ "$expected" = "$actual" ] || { echo "sha256 mismatch"; exit 1; }
+          [ "$size_expected" = "$size_actual" ] || { echo "size mismatch"; exit 1; }
+          [ "defs-$version" = "${GITHUB_REF_NAME}" ] || { echo "tag does not match manifest version"; exit 1; }
+          jq -e '.hashes | length > 0' rules.json > /dev/null
+
+      - name: Create release
+        uses: softprops/action-gh-release@v2
+        with:
+          name: ${{ github.ref_name }}
+          files: |
+            rules.json
+            manifest.json
+            manifest.json.sig

@@ -2,18 +2,18 @@
   "schema": 1,
   "defsVersion": "2026.12.15.4",
   "rulesVersion": "1.4.3",
-  "createdUtc": "2026-12-15T18:27:31Z",
+  "createdUtc": "2026-12-15T18:44:03Z",
   "minClientSchema": 1,
   "files": [
     {
       "name": "rules.json",
-      "sha256": "333ed5b43b251d910f5f2bd686c4f4bec041a9f1a6ec400d898f6d7862caffe4",
-      "size": 3738826
+      "sha256": "b9b4696e5b3e7c96afeaa31b0d366f49c7db381622768790e16e6bf63c62e2f1",
+      "size": 7826883
     },
     {
       "name": "network_iocs.json",
-      "sha256": "63419378a6b34cfc9d3b6d93b4c30191c608481513a2a0640925ad5fccc89cc8",
-      "size": 87
+      "sha256": "220470257a4c8edd7c6725e0f42947766f7a364aabef99f79332a893c1d1743e",
+      "size": 1813487
     }
   ]
 }

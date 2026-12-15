@@ -1,0 +1,86 @@
+name: Daily definitions build & publish
+
+on:
+  schedule:
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+    inputs:
+      allow_drop:
+        description: 'Allow >20% hash count drop (emergency override)'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  build-and-publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install cryptography
+        run: python -m pip install --quiet cryptography
+
+      - name: Build, validate, and sign definitions
+        env:
+          ABUSECH_AUTH_KEY: ${{ secrets.ABUSECH_AUTH_KEY }}
+          CST_SIGNING_PRIVATE_KEY_XML: ${{ secrets.CST_SIGNING_PRIVATE_KEY_XML }}
+          ALLOW_DROP: ${{ inputs.allow_drop }}
+        run: |
+          args=()
+          if [ "$ALLOW_DROP" = "true" ]; then
+            args+=(--allow-drop)
+          fi
+          python3 scripts/build_definitions.py "${args[@]}"
+
+      - name: Commit, tag, and push definitions
+        id: commit_tag
+        run: |
+          version=$(jq -r '.defsVersion' manifest.json)
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+          echo "tag=defs-$version" >> "$GITHUB_OUTPUT"
+          git config user.name "GenNowGamer"
+          git config user.email "GenNowGamer@users.noreply.github.com"
+          git add feeds/hash_iocs.json network_iocs.json rules.json manifest.json manifest.json.sig
+          git commit -m "Definitions $version (automated daily build)"
+          git tag "defs-$version"
+          git push origin HEAD:main
+          git push origin "defs-$version"
+
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.commit_tag.outputs.tag }}
+          name: ${{ steps.commit_tag.outputs.tag }}
+          files: |
+            rules.json
+            network_iocs.json
+            manifest.json
+            manifest.json.sig
+
+      - name: Stage GitHub Pages mirror
+        run: |
+          mkdir -p _site/latest
+          cp rules.json network_iocs.json manifest.json manifest.json.sig _site/latest/
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

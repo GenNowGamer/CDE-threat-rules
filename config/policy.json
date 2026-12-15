@@ -1,0 +1,196 @@
+{
+  "rulesVersion": "1.4.3",
+  "heuristicThresholds": {
+    "maxQuickScanFiles": 4000,
+    "maxQuickHashFileSizeMb": 16,
+    "maxFullHashFileSizeMb": 64,
+    "maxYaraTextFileSizeMb": 4,
+    "maxYaraByteFileSizeMb": 8,
+    "maxEntropyFileSizeMb": 8,
+    "maxEntropyBytesToScan": 65536,
+    "highEntropyThreshold": 7.2,
+    "minCombinedSignals": 2,
+    "maxSignatureVerificationMs": 2000,
+    "maxArchiveAnalysisMs": 400,
+    "slowFileThresholdMs": 1500,
+    "maxSlowFileTelemetryEntries": 25,
+    "suspiciousSectionNames": [
+      ".upx",
+      ".aspack",
+      ".packed",
+      ".petite",
+      ".themida",
+      ".vmp"
+    ],
+    "dependencyTrustPolicy": {
+      "enabled": true,
+      "minDllSignalsOutsideRiskPath": 3,
+      "ignoreMissingVersionMetadataInTrustedPaths": true,
+      "trustedInstallPathRegex": "(\\\\program files\\\\|\\\\program files \\(x86\\)\\\\|appdata\\\\local\\\\programs\\\\|^c:\\\\windows\\\\system32\\\\|^c:\\\\windows\\\\syswow64\\\\)",
+      "siblingSignedExeTrust": true,
+      "dependencyExtensions": [
+        ".dll"
+      ]
+    }
+  },
+  "correlationRules": {
+    "enabled": true,
+    "promoteOnPersistence": true,
+    "promoteOnProcessLaunch": true,
+    "requireExactPathForPromotion": true,
+    "promoteMinDetectorWeight": 70
+  },
+  "bootPolicies": {
+    "enabled": true,
+    "strictnessProfile": "Balanced",
+    "applyBalancedToCustomScan": false,
+    "customScanGuardEnabled": true,
+    "enableMbrVbrChecks": true,
+    "enableBootCodeHash": true
+  },
+  "bootFilePolicies": {
+    "enabled": true,
+    "integrityMode": "SignerPlusHash",
+    "requiredPaths": [
+      "EFI\\Microsoft\\Boot\\bootmgfw.efi",
+      "EFI\\Boot\\bootx64.efi"
+    ],
+    "allowedSigners": [
+      "Microsoft Windows",
+      "Microsoft Corporation"
+    ],
+    "hashAllowlist": [],
+    "hashAllowlistProfiles": [],
+    "enforceHashAllowlist": false
+  },
+  "bcdPolicies": {
+    "enabled": true,
+    "forbiddenFlags": [
+      "testsigning",
+      "debug",
+      "nointegritychecks"
+    ],
+    "suspiciousLoaderPathRegex": [
+      "\\temp\\",
+      "\\users\\public\\",
+      "\\appdata\\",
+      "\\programdata\\"
+    ]
+  },
+  "sectorPolicies": {
+    "enabled": true,
+    "requireMbrSignature": true,
+    "checkGptProtectiveMbr": true,
+    "bootCodeHashAlgorithm": "SHA256",
+    "knownBootCodeHashes": []
+  },
+  "defenderExclusionPolicies": {
+    "enabled": true,
+    "suspiciousPathRegex": [
+      "\\\\temp\\\\",
+      "\\\\appdata\\\\",
+      "\\\\users\\\\public\\\\",
+      "\\\\programdata\\\\",
+      "^[a-z]:\\\\?$"
+    ],
+    "suspiciousExtensionRegex": [
+      "^\\.?(exe|dll|bat|cmd|ps1|js|vbs|scr)$"
+    ],
+    "allowlistedExclusions": []
+  },
+  "ransomwareTamperPolicies": {
+    "enabled": true,
+    "requireVssRunning": false,
+    "checkWinRe": true,
+    "checkBackupServices": [
+      "VSS",
+      "swprv",
+      "wbengine"
+    ],
+    "highSeverityWhenMultiple": true
+  },
+  "driverFilterPolicies": {
+    "enabled": true,
+    "unsignedAlert": true,
+    "knownBadNames": [],
+    "allowlistedPublishers": [
+      "Microsoft Corporation",
+      "Microsoft Windows",
+      "Microsoft Windows Hardware Compatibility Publisher"
+    ],
+    "allowlistedFilterNames": [
+      "WdFilter",
+      "FsDepends",
+      "luafv",
+      "npsvctrig",
+      "FileInfo",
+      "Wof",
+      "WIMMount",
+      "storqosflt",
+      "wcifs",
+      "FileCrypt",
+      "bindflt",
+      "CldFlt",
+      "PrjFlt",
+      "bfs",
+      "gameflt",
+      "UCPD",
+      "UnionFS",
+      "EhStorClass",
+      "fvevol",
+      "partmgr",
+      "volsnap",
+      "iorate",
+      "rdyboost",
+      "applockerfltr",
+      "mbamchameleon",
+      "MBAMFarflt",
+      "MBAMProtection"
+    ]
+  },
+  "patterns": {
+    "malware": [
+      "(^|[^a-z])mimikatz([^a-z]|$)",
+      "(^|[^a-z])cobalt.?strike([^a-z]|$)",
+      "(^|[^a-z])meterpreter([^a-z]|$)",
+      "(^|[^a-z])(ransomware|cryptolocker|stealerware|infostealer)([^a-z]|$)"
+    ],
+    "pup": [
+      "(^|[^a-z])(toolbar.*(install|setup|update|bundle)|.*toolbar.*(addon|extension|plugin))([^a-z]|$)",
+      "(^|[^a-z])adware([^a-z]|$)",
+      "(^|[^a-z])driverupdater([^a-z]|$)",
+      "(^|[^a-z])optimizer([^a-z]|$)",
+      "(^|[^a-z])coinminer([^a-z]|$)"
+    ],
+    "pum": [
+      "disableantispyware",
+      "disableantivirus",
+      "disabletamperprotection",
+      "proxyenable\\s*=\\s*1",
+      "wpad"
+    ],
+    "hostsSuspicious": [
+      "update",
+      "security",
+      "defender",
+      "antivirus"
+    ]
+  },
+  "onlineReputation": {
+    "enabled": true,
+    "provider": "circl",
+    "endpoint": "https://hashlookup.circl.lu/bulk/sha1",
+    "applyToModes": [
+      "ThreatScan",
+      "FullScan",
+      "CustomScan"
+    ],
+    "batchSize": 40,
+    "timeoutSeconds": 5,
+    "minTrustScore": 90,
+    "skipInWinPE": true,
+    "enabledForThreatScan": true,
+    "maxLookupsPerScan": 5000,
+    "sha256ProviderNote": "CIRCL bulk endpoint is SHA-1 only; SHA-256 reputation requires a future provider."
+  }
+}

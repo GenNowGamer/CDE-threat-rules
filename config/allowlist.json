@@ -1,0 +1,177 @@
+{
+  "signerPolicies": {
+    "allowPublishers": [
+      "Microsoft Corporation",
+      "Microsoft Windows",
+      "Microsoft Windows Publisher",
+      ".NET",
+      "Microsoft .NET",
+      "Google LLC",
+      "Google Inc",
+      "Mozilla Corporation",
+      "Adobe Inc.",
+      "Adobe Systems",
+      "Oracle Corporation",
+      "Apple Inc.",
+      "Valve Corp",
+      "NVIDIA Corporation",
+      "Intel Corporation",
+      "Advanced Micro Devices",
+      "Canonical Ltd",
+      "GitHub, Inc.",
+      "Python Software Foundation",
+      "Epic Games, Inc.",
+      "Epic Games",
+      "Opera Software ASA",
+      "The Git Development Community",
+      "Git for Windows",
+      "Incredibuild Software Ltd."
+    ],
+    "denyPublishers": []
+  },
+  "knownGoodPolicy": {
+    "enabled": true,
+    "storageMode": "Memory",
+    "skipContentScan": true,
+    "hashAllowlist": [],
+    "hashAllowlistProfiles": [
+      {
+        "name": "Win10_22H2_AMD64",
+        "osBuildRegex": "^1904[1-5]$",
+        "productRegex": "Windows 10",
+        "files": [
+          "baselines/win10_22h2_amd64.json"
+        ]
+      },
+      {
+        "name": "Win11_23H2_AMD64",
+        "osBuildRegex": "^226[23]1$",
+        "productRegex": "Windows 11",
+        "files": [
+          "baselines/win11_23h2_amd64.json"
+        ]
+      },
+      {
+        "name": "Win11_26200_AMD64",
+        "osBuildRegex": "^26[12]00$",
+        "productRegex": "Windows 10|Windows 11",
+        "files": [
+          "baselines/win11_26200_amd64.json"
+        ]
+      },
+      {
+        "name": "Win11_26300_AMD64",
+        "osBuildRegex": "^26300$",
+        "productRegex": "Windows 10|Windows 11",
+        "files": [
+          "baselines/win11_26300_amd64.json"
+        ]
+      }
+    ],
+    "sqlitePath": "goodware.db",
+    "fuzzyHashEnabled": false,
+    "trustedSignerEarlyExit": {
+      "enabled": true,
+      "extensions": [
+        ".exe",
+        ".dll",
+        ".sys"
+      ],
+      "requireValidSignature": true
+    }
+  },
+  "pathExclusions": {
+    "applyToModes": [
+      "ThreatScan",
+      "FullScan",
+      "CustomScan"
+    ],
+    "customModePolicy": "Tier1Only",
+    "patterns": [
+      "*\\code\\user\\history\\*",
+      "*\\cursor\\user\\history\\*",
+      "*\\appdata\\local\\temp\\cursor-sandbox-cache\\*",
+      "*\\appdata\\roaming\\amd\\chipset_driver_installer\\*",
+      "*\\appdata\\local\\temp\\cst_contract_validate_*",
+      "*\\appdata\\local\\temp\\werdmzvp\\*",
+      "*\\appdata\\roaming\\movavi video suite 23\\*",
+      "*\\appdata\\roaming\\movavi photo editor 23\\*",
+      "*\\appdata\\local\\temp\\????????.???\\*",
+      "*\\appdata\\local\\temp\\vs\\setup\\*",
+      "*\\appdata\\roaming\\bin\\*",
+      "*\\appdata\\roaming\\data\\*",
+      "*\\appdata\\roaming\\python\\*",
+      "*\\appdata\\roaming\\playme\\*",
+      "*\\appdata\\roaming\\microsoft\\installer\\*",
+      "*\\epic games\\*\\thirdparty\\icu\\*",
+      "*\\microsoft shared\\vs7debug\\*",
+      "*\\reference assemblies\\microsoft\\vsta30\\*",
+      "*\\program files\\git\\usr\\bin\\[[]*.exe",
+      "*\\opera software\\opera stable\\browser.js"
+    ],
+    "tiers": {
+      "tier1": {
+        "applyToModes": [
+          "ThreatScan",
+          "FullScan",
+          "CustomScan"
+        ],
+        "patterns": [
+          "*\\code\\user\\history\\*",
+          "*\\cursor\\user\\history\\*",
+          "*\\appdata\\local\\temp\\cursor-sandbox-cache\\*",
+          "*\\appdata\\roaming\\amd\\chipset_driver_installer\\*",
+          "*\\appdata\\local\\temp\\cst_contract_validate_*",
+          "*\\appdata\\local\\temp\\werdmzvp\\*",
+          "*\\appdata\\roaming\\movavi video suite 23\\*",
+          "*\\appdata\\roaming\\movavi photo editor 23\\*",
+          "*\\appdata\\local\\temp\\????????.???\\*",
+          "*\\appdata\\local\\temp\\vs\\setup\\*",
+          "*\\appdata\\roaming\\bin\\*",
+          "*\\appdata\\roaming\\data\\*",
+          "*\\appdata\\roaming\\python\\*",
+          "*\\appdata\\roaming\\playme\\*",
+          "*\\appdata\\roaming\\microsoft\\installer\\*",
+          "*\\epic games\\*\\thirdparty\\icu\\*",
+          "*\\microsoft shared\\vs7debug\\*",
+          "*\\reference assemblies\\microsoft\\vsta30\\*",
+          "*\\program files\\git\\usr\\bin\\[[]*.exe",
+          "*\\opera software\\opera stable\\browser.js"
+        ]
+      },
+      "tier2": {
+        "applyToModes": [
+          "ThreatScan",
+          "FullScan"
+        ],
+        "patterns": [
+          "*\\appdata\\roaming\\google\\*",
+          "*\\appdata\\roaming\\npm\\*",
+          "*\\appdata\\roaming\\obs-studio\\*",
+          "*\\appdata\\roaming\\vortex\\*",
+          "*\\nvidia gpu computing toolkit\\cuda\\*",
+          "*\\epic games\\launcher\\*",
+          "*\\microsoft\\copilot\\*",
+          "*\\program files\\adobe\\acrobat*\\*",
+          "*\\program files (x86)\\incredibuild\\*"
+        ]
+      },
+      "tier3": {
+        "applyToModes": [
+          "FullScan"
+        ],
+        "patterns": [
+          "*\\windows\\winsxs\\*",
+          "*\\windows\\fonts\\*",
+          "*\\windows\\assembly\\*",
+          "*\\windows\\softwaredistribution\\datastore\\*",
+          "*\\windows\\softwaredistribution\\download\\*",
+          "*\\program files\\windowsapps\\*",
+          "*\\node_modules\\*",
+          "*\\.git\\objects\\*",
+          "*\\appdata\\local\\packages\\*"
+        ]
+      }
+    }
+  }
+}

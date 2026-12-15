@@ -1,0 +1,300 @@
+{
+  "yaraLikeRules": [
+    {
+      "name": "PS_Download_And_Encoded_Exec",
+      "enabled": true,
+      "type": "Malware",
+      "severity": "Critical",
+      "confidence": 0.93,
+      "logic": "all",
+      "extensions": [
+        ".ps1"
+      ],
+      "containsText": [
+        "invoke-webrequest",
+        "-enc "
+      ],
+      "pathRegex": "(appdata\\\\(local\\\\)?temp|\\\\windows\\\\temp|\\\\users\\\\public|\\\\downloads|startup)"
+    },
+    {
+      "name": "Script_HighRisk_Path_Execution_Chain",
+      "enabled": true,
+      "type": "Suspicious",
+      "severity": "Medium",
+      "confidence": 0.71,
+      "logic": "all",
+      "extensions": [
+        ".ps1",
+        ".js",
+        ".vbs",
+        ".bat",
+        ".cmd",
+        ".wsf",
+        ".lnk"
+      ],
+      "pathRegex": "appdata\\\\(local\\\\temp|roaming)",
+      "containsText": [
+        "powershell -nop"
+      ]
+    },
+    {
+      "name": "PE_Suspect_Metadata_Family_Strings",
+      "enabled": true,
+      "type": "Malware",
+      "class": "virus",
+      "severity": "High",
+      "confidence": 0.84,
+      "logic": "all",
+      "peMetadataMinHits": 2,
+      "extensions": [
+        ".exe",
+        ".dll",
+        ".sys"
+      ],
+      "peMetadataStrings": [
+        "mimikatz",
+        "meterpreter",
+        "cobalt strike",
+        "lazagne",
+        "stealc",
+        "redline stealer",
+        "raccoon stealer",
+        "vidar stealer"
+      ],
+      "pathRegex": "(appdata\\\\(local\\\\)?temp|\\\\windows\\\\temp|\\\\users\\\\public|\\\\downloads|startup)",
+      "excludePathRegex": "(vbcscompiler\\\\analyzerassemblyloader|\\\\.nuget\\\\|\\\\nuget\\\\packages\\\\)"
+    },
+    {
+      "name": "LOLBin_Certutil_Download",
+      "enabled": true,
+      "type": "Malware",
+      "severity": "High",
+      "confidence": 0.88,
+      "logic": "all",
+      "extensions": [
+        ".ps1",
+        ".bat",
+        ".cmd"
+      ],
+      "containsText": [
+        "certutil",
+        "-urlcache"
+      ],
+      "pathRegex": "(appdata\\\\(local\\\\)?temp|\\\\windows\\\\temp|\\\\users\\\\public|\\\\downloads|startup)"
+    },
+    {
+      "name": "LOLBin_Mshta_Remote",
+      "enabled": true,
+      "type": "Malware",
+      "severity": "High",
+      "confidence": 0.85,
+      "logic": "all",
+      "extensions": [
+        ".ps1",
+        ".bat",
+        ".cmd",
+        ".lnk"
+      ],
+      "containsText": [
+        "mshta",
+        "http"
+      ],
+      "pathRegex": "(appdata\\\\(local\\\\)?temp|\\\\windows\\\\temp|\\\\users\\\\public|\\\\downloads|startup)"
+    },
+    {
+      "name": "LOLBin_Regsvr32_Scrobj",
+      "enabled": true,
+      "type": "Malware",
+      "severity": "High",
+      "confidence": 0.87,
+      "logic": "all",
+      "extensions": [
+        ".ps1",
+        ".bat",
+        ".cmd"
+      ],
+      "containsText": [
+        "regsvr32",
+        "scrobj"
+      ],
+      "pathRegex": "(appdata\\\\(local\\\\)?temp|\\\\windows\\\\temp|\\\\users\\\\public|\\\\downloads|startup)"
+    },
+    {
+      "name": "LOLBin_Bitsadmin_Transfer",
+      "enabled": true,
+      "type": "Malware",
+      "severity": "High",
+      "confidence": 0.86,
+      "logic": "all",
+      "extensions": [
+        ".ps1",
+        ".bat",
+        ".cmd"
+      ],
+      "containsText": [
+        "bitsadmin",
+        "/transfer"
+      ],
+      "pathRegex": "(appdata\\\\(local\\\\)?temp|\\\\windows\\\\temp|\\\\users\\\\public|\\\\downloads|startup)"
+    },
+    {
+      "name": "PS_FromBase64_IEX",
+      "enabled": true,
+      "type": "Malware",
+      "severity": "Critical",
+      "confidence": 0.91,
+      "logic": "all",
+      "extensions": [
+        ".ps1"
+      ],
+      "containsText": [
+        "[convert]::frombase64string",
+        "iex"
+      ],
+      "pathRegex": "(appdata\\\\(local\\\\)?temp|\\\\windows\\\\temp|\\\\users\\\\public|\\\\downloads|startup)"
+    },
+    {
+      "name": "PS_DownloadString_IEX",
+      "enabled": true,
+      "type": "Malware",
+      "severity": "Critical",
+      "confidence": 0.92,
+      "logic": "all",
+      "extensions": [
+        ".ps1"
+      ],
+      "containsText": [
+        "downloadstring",
+        "iex"
+      ],
+      "pathRegex": "(appdata\\\\(local\\\\)?temp|\\\\windows\\\\temp|\\\\users\\\\public|\\\\downloads|startup)"
+    },
+    {
+      "name": "PS_WebClient_IEX",
+      "enabled": true,
+      "type": "Malware",
+      "severity": "Critical",
+      "confidence": 0.9,
+      "logic": "all",
+      "extensions": [
+        ".ps1"
+      ],
+      "containsText": [
+        "new-object net.webclient",
+        "iex"
+      ],
+      "pathRegex": "(appdata\\\\(local\\\\)?temp|\\\\windows\\\\temp|\\\\users\\\\public|\\\\downloads|startup)"
+    },
+    {
+      "name": "PS_HiddenWindow_Encoded",
+      "enabled": true,
+      "type": "Malware",
+      "severity": "High",
+      "confidence": 0.88,
+      "logic": "all",
+      "extensions": [
+        ".ps1",
+        ".bat",
+        ".cmd"
+      ],
+      "containsText": [
+        "powershell",
+        "-windowstyle hidden",
+        "-enc"
+      ],
+      "pathRegex": "(appdata\\\\(local\\\\)?temp|\\\\windows\\\\temp|\\\\users\\\\public|\\\\downloads|startup)"
+    },
+    {
+      "name": "Script_CreateObject_Shell",
+      "enabled": true,
+      "type": "Suspicious",
+      "severity": "Medium",
+      "confidence": 0.65,
+      "logic": "all",
+      "extensions": [
+        ".vbs",
+        ".js",
+        ".jse",
+        ".wsf"
+      ],
+      "pathRegex": "appdata\\(local\\temp|roaming)|\\windows\\temp\\|\\users\\public\\|\\downloads\\|start menu\\programs\\startup",
+      "containsText": [
+        "createobject",
+        "wscript.shell"
+      ]
+    },
+    {
+      "name": "Script_RegWrite_Run_Persistence",
+      "enabled": true,
+      "type": "Suspicious",
+      "severity": "High",
+      "confidence": 0.79,
+      "logic": "all",
+      "extensions": [
+        ".vbs",
+        ".js",
+        ".jse",
+        ".wsf"
+      ],
+      "containsText": [
+        "regwrite",
+        "currentversion\\\\run"
+      ],
+      "pathRegex": "(appdata\\\\(local\\\\)?temp|\\\\windows\\\\temp|\\\\users\\\\public|\\\\downloads|startup)"
+    },
+    {
+      "name": "Office_Macro_AutoOpen",
+      "enabled": true,
+      "type": "Suspicious",
+      "severity": "Medium",
+      "confidence": 0.68,
+      "logic": "any",
+      "extensions": [
+        ".docm",
+        ".xlsm",
+        ".pptm"
+      ],
+      "containsText": [
+        "autoopen",
+        "document_open",
+        "workbook_open"
+      ],
+      "pathRegex": "(appdata\\\\(local\\\\)?temp|\\\\windows\\\\temp|\\\\users\\\\public|\\\\downloads|startup)"
+    },
+    {
+      "name": "Office_Macro_Shell_Exec",
+      "enabled": true,
+      "type": "Malware",
+      "severity": "High",
+      "confidence": 0.8,
+      "logic": "all",
+      "extensions": [
+        ".docm",
+        ".xlsm",
+        ".pptm"
+      ],
+      "containsText": [
+        "createobject",
+        "shell"
+      ],
+      "pathRegex": "(appdata\\\\(local\\\\)?temp|\\\\windows\\\\temp|\\\\users\\\\public|\\\\downloads|startup)"
+    },
+    {
+      "name": "PS_LSASS_Dump",
+      "enabled": true,
+      "type": "Malware",
+      "class": "virus",
+      "severity": "Critical",
+      "confidence": 0.95,
+      "logic": "all",
+      "extensions": [
+        ".ps1"
+      ],
+      "containsText": [
+        "lsass",
+        "minidump"
+      ],
+      "pathRegex": "(appdata\\\\(local\\\\)?temp|\\\\windows\\\\temp|\\\\users\\\\public|\\\\downloads|startup)"
+    }
+  ]
+}

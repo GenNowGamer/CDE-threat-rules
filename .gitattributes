@@ -1,3 +1,4 @@
 rules.json -text
+network_iocs.json -text
 manifest.json -text
 manifest.json.sig -text

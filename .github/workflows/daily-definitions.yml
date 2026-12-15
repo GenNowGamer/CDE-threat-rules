@@ -54,7 +54,7 @@ jobs:
           echo "tag=defs-$version" >> "$GITHUB_OUTPUT"
           git config user.name "GenNowGamer"
           git config user.email "GenNowGamer@users.noreply.github.com"
-          git add feeds/hash_iocs.json network_iocs.json rules.json manifest.json manifest.json.sig
+          git add feeds/hash_iocs.json network_iocs.json loldrivers.json yara_core.yar rules.json manifest.json manifest.json.sig
           git commit -m "Definitions $version (automated daily build)"
           git tag "defs-$version"
           git push origin HEAD:main
@@ -68,13 +68,15 @@ jobs:
           files: |
             rules.json
             network_iocs.json
+            loldrivers.json
+            yara_core.yar
             manifest.json
             manifest.json.sig
 
       - name: Stage GitHub Pages mirror
         run: |
           mkdir -p _site/latest
-          cp rules.json network_iocs.json manifest.json manifest.json.sig _site/latest/
+          cp rules.json network_iocs.json loldrivers.json yara_core.yar manifest.json manifest.json.sig _site/latest/
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3

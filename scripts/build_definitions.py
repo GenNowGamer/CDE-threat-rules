@@ -49,6 +49,7 @@ REQUIRED_SECTIONS = [
 
 MB_API = "https://mb-api.abuse.ch/api/v1/"
 TF_API = "https://threatfox-api.abuse.ch/api/v1/"
+LOLDRIVERS_API = "https://www.loldrivers.io/api/drivers.json"
 
 
 def utc_now() -> dt.datetime:
@@ -360,6 +361,41 @@ def fetch_threatfox(auth_key: str, merged: dict[str, dict], now: dt.datetime) ->
         return 0, 0, network_iocs
 
 
+def fetch_loldrivers(now: dt.datetime) -> tuple[bool, dict]:
+    drivers: dict[str, dict] = {}
+    try:
+        req = urllib.request.Request(
+            LOLDRIVERS_API,
+            headers={"User-Agent": "CDE-ThreatRules-Builder/1.0"},
+            method="GET",
+        )
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            raw = json.loads(resp.read().decode("utf-8"))
+        for entry in raw:
+            cat = str(entry.get("Category") or "vulnerable").lower()
+            for sample in entry.get("KnownVulnerableSamples") or []:
+                h = str(sample.get("SHA256") or "").strip().upper()
+                if not SHA256_RE.match(h):
+                    continue
+                ev = sample.get("ResearchEvidence") or {}
+                name = str(ev.get("OriginalFilename") or ev.get("Filename") or entry.get("Id") or "driver.sys")
+                drivers[h] = {
+                    "sha256": h,
+                    "category": "malicious" if "malicious" in cat else "vulnerable",
+                    "name": name,
+                }
+        out = {
+            "updatedUtc": iso_utc(now),
+            "count": len(drivers),
+            "drivers": [drivers[k] for k in sorted(drivers.keys())],
+        }
+        print(f"[LOLDrivers] {len(drivers)} driver hashes")
+        return True, out
+    except Exception as exc:
+        print(f"[LOLDrivers] WARN: {exc}", file=sys.stderr)
+        return False, {}
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--repo-root", default=".")
@@ -407,6 +443,13 @@ def main() -> int:
             network_iocs = json.loads(net_path.read_text(encoding="utf-8-sig"))
     elif net_path.exists():
         network_iocs = json.loads(net_path.read_text(encoding="utf-8-sig"))
+
+    lol_path = repo_root / "loldrivers.json"
+    lol_ok, lol_data = fetch_loldrivers(now) if not args.skip_fetch else (False, {})
+    if lol_ok:
+        write_utf8_lf(lol_path, json.dumps(lol_data, indent=2) + "\n")
+    elif not lol_path.exists():
+        write_utf8_lf(lol_path, json.dumps({"updatedUtc": iso_utc(now), "count": 0, "drivers": []}, indent=2) + "\n")
 
     # Expiry pruning (> 548 days since lastSeen)
     cutoff = now - dt.timedelta(days=EXPIRY_DAYS)
@@ -473,8 +516,10 @@ def main() -> int:
     defs_version = compute_defs_version(repo_root, now)
     if priv_xml:
         files_meta = []
-        for fname in ("rules.json", "network_iocs.json"):
+        for fname in ("rules.json", "network_iocs.json", "loldrivers.json", "yara_core.yar"):
             fp = repo_root / fname
+            if not fp.exists():
+                continue
             raw_bytes = fp.read_bytes()
             files_meta.append(
                 {

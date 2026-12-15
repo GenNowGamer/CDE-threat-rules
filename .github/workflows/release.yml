@@ -39,5 +39,7 @@ jobs:
           files: |
             rules.json
             network_iocs.json
+            loldrivers.json
+            yara_core.yar
             manifest.json
             manifest.json.sig

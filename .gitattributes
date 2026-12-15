@@ -1,4 +1,6 @@
 rules.json -text
 network_iocs.json -text
+loldrivers.json -text
+yara_core.yar -text
 manifest.json -text
 manifest.json.sig -text

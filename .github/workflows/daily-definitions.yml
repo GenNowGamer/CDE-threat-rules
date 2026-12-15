@@ -46,6 +46,9 @@ jobs:
           fi
           python3 scripts/build_definitions.py "${args[@]}"
 
+      - name: Run detection & false-positive quality gate
+        run: python3 scripts/test_definitions_quality.py
+
       - name: Commit, tag, and push definitions
         id: commit_tag
         run: |

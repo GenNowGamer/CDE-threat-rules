@@ -1,8 +1,8 @@
 {
     "schema":  1,
-    "defsVersion":  "2026.12.15.1",
+    "defsVersion":  "2026.12.15.2",
     "rulesVersion":  "1.4.3",
-    "createdUtc":  "2026-12-15T17:57:51Z",
+    "createdUtc":  "2026-12-15T18:04:33Z",
     "minClientSchema":  1,
     "files":  [
                   {

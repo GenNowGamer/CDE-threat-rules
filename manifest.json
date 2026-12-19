@@ -1,23 +1,23 @@
 {
   "schema": 1,
-  "defsVersion": "2026.12.18.1",
+  "defsVersion": "2026.12.19.1",
   "rulesVersion": "1.4.3",
-  "createdUtc": "2026-12-18T11:54:49Z",
+  "createdUtc": "2026-12-19T11:24:50Z",
   "minClientSchema": 1,
   "files": [
     {
       "name": "rules.json",
-      "sha256": "8cafaca81a9e23b1857a59cd8868984ad69d3fabd81c35852146d3dbacbd0b7f",
-      "size": 8508272
+      "sha256": "a1c920b888f6025003bbab299832da64b4c76e363f58b8ad5512ecf8a86a2bc4",
+      "size": 8654652
     },
     {
       "name": "network_iocs.json",
-      "sha256": "95d37d22e567c6fa130a8c533ae2629bf406fa6069b6a01a1e9790f979da2d4e",
-      "size": 2042127
+      "sha256": "14f202413091817fbed09426afb22e8c35edeb7e0cc5cf55756796acbca44924",
+      "size": 2101806
     },
     {
       "name": "loldrivers.json",
-      "sha256": "71c8a481f99236423e5c83c158c6a2057b824bf5e01530a10c029eef8aeef80b",
+      "sha256": "29814a8c1239311b7dab3f606feda51cb9ffa5423e635556f228d4a308b139e6",
       "size": 361740
     },
     {

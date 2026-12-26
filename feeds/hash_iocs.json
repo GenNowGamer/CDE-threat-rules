@@ -3604,6 +3604,21 @@
     "expiresUtc": "2028-06-14T02:35:26Z"
   },
   {
+    "sha256": "02C31F0B70E5305973D15085D2173D00B7599C38B0127043E838C10184FA16BA",
+    "family": "Unknown malware",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown malware. First seen: 2026-12-26T08:22:00Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T08:22:00Z",
+    "lastSeen": "2026-12-26T08:22:00Z",
+    "confidence": 0.8,
+    "expiresUtc": "2028-06-26T08:22:00Z"
+  },
+  {
     "sha256": "02C6E806B48E22504675F673775114453D76ED7386A0CB450CCD17643610ED87",
     "family": "Unknown malware",
     "severity": "Critical",
@@ -5974,6 +5989,21 @@
     "lastSeen": "2026-12-16T04:36:55Z",
     "confidence": 0.8,
     "expiresUtc": "2028-06-16T04:36:55Z"
+  },
+  {
+    "sha256": "048745F692E0CF4F192A3B8E1A8AAB501873192C338CA2E52CBED9B40BE438A2",
+    "family": "Unknown malware",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown malware. First seen: 2026-12-26T08:20:44Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T08:20:44Z",
+    "lastSeen": "2026-12-26T08:20:44Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T08:20:44Z"
   },
   {
     "sha256": "0490E982E08CAB0B17EBF6496DE33A7E82C59D45B4EFB3A9A8C607CA7B107E7D",
@@ -9203,6 +9233,21 @@
     "expiresUtc": "2027-01-04T03:17:49Z"
   },
   {
+    "sha256": "06C490630D7E7C3C4CF12BDA22B01A9D762ABED5EA36BF4D3E44B5F7C18ABB62",
+    "family": "Unknown Stealer",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown Stealer. First seen: 2026-12-26T08:19:29Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T08:19:29Z",
+    "lastSeen": "2026-12-26T07:09:32Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T07:09:32Z"
+  },
+  {
     "sha256": "06C5648589D017E77829D3D74FBC21DFD3719987D5B8C0B01280381D7FEFAFAB",
     "family": "CobaltStrike",
     "severity": "Critical",
@@ -9441,6 +9486,21 @@
     "lastSeen": "2026-12-10T21:35:36Z",
     "confidence": 0.8,
     "expiresUtc": "2028-06-10T21:35:36Z"
+  },
+  {
+    "sha256": "06F554E58EE1DBEA2CCE2FFD46043F91A3C81035A0EF34056AA2F849069DE5CE",
+    "family": "Recent",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Recent. First seen: 2026-12-26T08:45:44Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T08:45:44Z",
+    "lastSeen": "2026-12-26T08:45:44Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T08:45:44Z"
   },
   {
     "sha256": "06F870A642852A3A63BD8B0E1B8ECA9969500582AFA83A2315EBB3627D08C136",
@@ -11199,6 +11259,21 @@
     "expiresUtc": "2028-05-10T07:55:18Z"
   },
   {
+    "sha256": "08538512F74A1135DD373F5465783C684A6C45AA24D9647D4231B4E19B1A8897",
+    "family": "Unknown Loader",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown Loader. First seen: 2026-12-26T12:10:09Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T12:10:09Z",
+    "lastSeen": "2026-12-26T12:10:09Z",
+    "confidence": 0.8,
+    "expiresUtc": "2028-06-26T12:10:09Z"
+  },
+  {
     "sha256": "08562D82C9A5F1C493D37E2D4C5FE26E5ECC5E431F7DE987F27154962DB12D26",
     "family": "Mirai",
     "severity": "Critical",
@@ -11497,6 +11572,21 @@
     "lastSeen": "2026-12-17T15:36:14Z",
     "confidence": 0.8,
     "expiresUtc": "2028-06-17T15:36:14Z"
+  },
+  {
+    "sha256": "08B240A2C84A35537988A0EAB07B44B1B418606CF1145F94C50441E32B54C768",
+    "family": "Mirai",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Mirai. First seen: 2026-12-26T11:54:15Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T11:54:15Z",
+    "lastSeen": "2026-12-26T11:54:15Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T11:54:15Z"
   },
   {
     "sha256": "08B54179C5928AACF3DF4B1A0C45DE05A572E701DEFCB8545F9B0BC8CB9738D1",
@@ -15222,6 +15312,21 @@
     "expiresUtc": "2028-06-09T04:35:30Z"
   },
   {
+    "sha256": "0BA9B7805126200360C2C1E4A1E5091B050B454E36C9DA8297D6D46124338D4E",
+    "family": "Unknown Stealer",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown Stealer. First seen: 2026-12-26T08:19:34Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T08:19:34Z",
+    "lastSeen": "2026-12-26T08:19:34Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T08:19:34Z"
+  },
+  {
     "sha256": "0BAB50FF6DA2D1336D97510576CB9CC44483F5947FEF5346E7B6BE69DF84E95D",
     "family": "GuLoader",
     "severity": "Critical",
@@ -16691,6 +16796,21 @@
     "lastSeen": "2026-04-01T14:33:12Z",
     "confidence": 0.95,
     "expiresUtc": "2027-10-01T14:33:12Z"
+  },
+  {
+    "sha256": "0CC565F7CF8DEF65C790375F42604E777DBA877823FB2CA3E5704BD55D95B14F",
+    "family": "Recent",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Recent. First seen: 2026-12-26T08:47:21Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T08:47:21Z",
+    "lastSeen": "2026-12-26T08:47:21Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T08:47:21Z"
   },
   {
     "sha256": "0CC721E3144BA4A2EF4402E5BDF47E13284A8EED4014AE0D63398080C5795D37",
@@ -20716,6 +20836,21 @@
     "expiresUtc": "2028-06-14T12:35:27Z"
   },
   {
+    "sha256": "0FB0A09E32A4B40F7D8B1713C568741F0E93CA6DF3E2F2A82F773B1172A97644",
+    "family": "Mirai",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Mirai. First seen: 2026-12-26T08:49:04Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T08:49:04Z",
+    "lastSeen": "2026-12-26T08:49:04Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T08:49:04Z"
+  },
+  {
     "sha256": "0FB1A92685C5B5C186E2F92F95388D78B901D5370465FDF042D5B392BCB25381",
     "family": "RemcosRAT",
     "severity": "Critical",
@@ -20819,6 +20954,21 @@
     "lastSeen": "2026-12-13T04:03:41Z",
     "confidence": 0.85,
     "expiresUtc": "2028-06-13T04:03:41Z"
+  },
+  {
+    "sha256": "0FC12E03EE93D19003B2DD7117A66A3DA03BD6177AC6EB396ED52A40BE913DB6",
+    "family": "BLINDINGCAN",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: BLINDINGCAN. First seen: 2026-12-25T15:12:35Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-25T15:12:35Z",
+    "lastSeen": "2026-12-25T15:12:35Z",
+    "confidence": 0.8,
+    "expiresUtc": "2028-06-25T15:12:35Z"
   },
   {
     "sha256": "0FC560ADEAB6AE06EDB3DD0BE26107F7A988C669E39473F4FEC4E9358B1EDEC4",
@@ -22170,6 +22320,21 @@
     "lastSeen": "2026-12-14T04:42:16Z",
     "confidence": 0.8,
     "expiresUtc": "2028-06-14T04:42:16Z"
+  },
+  {
+    "sha256": "10CE4D1BFE9267FB3ECD998D443339A8E977820C5956B79F98D462AD573D6867",
+    "family": "Unknown Loader",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown Loader. First seen: 2026-12-26T12:10:10Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T12:10:10Z",
+    "lastSeen": "2026-12-26T12:10:10Z",
+    "confidence": 0.8,
+    "expiresUtc": "2028-06-26T12:10:10Z"
   },
   {
     "sha256": "10CEAF85B9E0B08EEB6933B0282A56C888C338F1E7DCD5676F22A3F0230333EA",
@@ -25220,6 +25385,21 @@
     "expiresUtc": "2028-06-21T13:45:11Z"
   },
   {
+    "sha256": "132D97B4D4030613E429AFF4A593C72876298DC8C73D0F699CA706D05D4F622C",
+    "family": "Recent",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Recent. First seen: 2026-12-26T08:45:41Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T08:45:41Z",
+    "lastSeen": "2026-12-26T08:45:41Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T08:45:41Z"
+  },
+  {
     "sha256": "1334FCF7FAD5BD46482039AB5A15608D2078B5E5C5E255C2FE226C2A52068393",
     "family": "Unknown Loader",
     "severity": "Critical",
@@ -26390,6 +26570,21 @@
     "expiresUtc": "2028-06-14T01:35:57Z"
   },
   {
+    "sha256": "142469013879593989DABA3C5AC0648AE9673A1834079C4E52AB0EC036D32D39",
+    "family": "AMOS",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: AMOS. First seen: 2026-12-26T01:09:03Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T01:09:03Z",
+    "lastSeen": "2026-12-26T01:09:03Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T01:09:03Z"
+  },
+  {
     "sha256": "142C65BD3773E741BEFE55C80929E8D04C7872A05D10D07920131003DCDC4317",
     "family": "AMOS",
     "severity": "Critical",
@@ -27169,6 +27364,21 @@
     "lastSeen": "2026-12-12T11:35:32Z",
     "confidence": 0.8,
     "expiresUtc": "2028-06-12T11:35:32Z"
+  },
+  {
+    "sha256": "14A99CDABDA01FAA916F4F6B09145DA12A07A3EA8B5F05D60CAEFE7B96A7359B",
+    "family": "Unknown malware",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown malware. First seen: 2026-12-25T22:26:51Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-25T22:26:51Z",
+    "lastSeen": "2026-12-25T22:26:51Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-25T22:26:51Z"
   },
   {
     "sha256": "14B0FDBA2BEB047D7796352CE56CEABEEBB1A70863F29F088A046CA05246196F",
@@ -30894,6 +31104,21 @@
     "expiresUtc": "2028-06-17T21:35:54Z"
   },
   {
+    "sha256": "173EC6C48EC04609F7BC8953EF549453F69B4818A036E261BE495A92D1424DC9",
+    "family": "Unknown malware",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown malware. First seen: 2026-12-25T15:12:26Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-25T15:12:26Z",
+    "lastSeen": "2026-12-25T15:12:26Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-25T15:12:26Z"
+  },
+  {
     "sha256": "173FCAA6B84BE7B3D3AF1D963365844A64E9CD8B96D355FF53C104A965CAEAE5",
     "family": "AsyncRAT",
     "severity": "Critical",
@@ -33052,6 +33277,21 @@
     "lastSeen": "2025-09-11T21:00:26Z",
     "confidence": 0.95,
     "expiresUtc": "2027-03-13T21:00:26Z"
+  },
+  {
+    "sha256": "18B4AE2586D77FA5FB23241B4D6B0886A12ECC92B36B0C7143D5B713821F153E",
+    "family": "Unknown malware",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown malware. First seen: 2026-12-26T08:20:41Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T08:20:41Z",
+    "lastSeen": "2026-12-26T08:20:41Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T08:20:41Z"
   },
   {
     "sha256": "18B5CF409DCAD30DAADBD9E559CFDD58693C27B7B65BC96A6F7859206507B4BE",
@@ -35815,6 +36055,21 @@
     "expiresUtc": "2028-06-25T11:44:52Z"
   },
   {
+    "sha256": "1ACD404469FDF77709B76675009FBAD5E2BAE8546A6BCDAEF6DBCC1406C03C2B",
+    "family": "Unknown Stealer",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown Stealer. First seen: 2026-12-26T08:19:32Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T08:19:32Z",
+    "lastSeen": "2026-12-26T08:19:32Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T08:19:32Z"
+  },
+  {
     "sha256": "1ACE2C48573AA62BF0CF258B223D45E7CC9B6E21B441FD2EE8D93A87E7CF0F9E",
     "family": "CobaltStrike",
     "severity": "Critical",
@@ -38308,6 +38563,21 @@
     "expiresUtc": "2028-06-14T01:36:09Z"
   },
   {
+    "sha256": "1CA843CB81E73A624455E0865958B7C7F88AC4A1D564F8EAB4C5E1626940CA2C",
+    "family": "Mirai",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Mirai. First seen: 2026-12-26T08:53:03Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T08:53:03Z",
+    "lastSeen": "2026-12-26T08:53:03Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T08:53:03Z"
+  },
+  {
     "sha256": "1CB0AAC5655E7CAE6D1310E3A568B341935183C52D32647DBDDD86694E175CE7",
     "family": "njrat",
     "severity": "Critical",
@@ -38396,6 +38666,21 @@
     "lastSeen": "2026-12-11T14:22:19Z",
     "confidence": 1.0,
     "expiresUtc": "2028-06-11T14:22:19Z"
+  },
+  {
+    "sha256": "1CB872D5877F67EB48AB43217E56D5D5D6A22C4A3618BB1479215C9C34DADB7B",
+    "family": "XMRIG",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: XMRIG. First seen: 2026-12-26T08:22:02Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T08:22:02Z",
+    "lastSeen": "2026-12-26T08:22:02Z",
+    "confidence": 0.8,
+    "expiresUtc": "2028-06-26T08:22:02Z"
   },
   {
     "sha256": "1CB8C2D93E713F0F4855462BB8A7E12392E29989F0833413E7C6B68EB251ECCD",
@@ -38712,6 +38997,21 @@
     "lastSeen": "2026-12-14T04:42:21Z",
     "confidence": 0.8,
     "expiresUtc": "2028-06-14T04:42:21Z"
+  },
+  {
+    "sha256": "1CFC0A4789C265BA0AB97061CF5ABAB5C0C952DC2C1F9A8D6A047A9158015F6F",
+    "family": "Unknown malware",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown malware. First seen: 2026-12-26T08:22:01Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T08:22:01Z",
+    "lastSeen": "2026-12-26T08:22:01Z",
+    "confidence": 0.8,
+    "expiresUtc": "2028-06-26T08:22:01Z"
   },
   {
     "sha256": "1CFC4790D3A11663C12E153C334F7E90AD50D17A0817BD05DB86F5AAE6D127E5",
@@ -39042,6 +39342,21 @@
     "lastSeen": "2026-10-21T21:23:54Z",
     "confidence": 0.95,
     "expiresUtc": "2028-04-21T21:23:54Z"
+  },
+  {
+    "sha256": "1D4419F0C802ED1668A209983E7A826550FA8489796DD3BF2444D3F2894112C4",
+    "family": "CatStorm",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: CatStorm. First seen: 2026-12-26T08:45:29Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T08:45:29Z",
+    "lastSeen": "2026-12-26T08:45:29Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T08:45:29Z"
   },
   {
     "sha256": "1D44D9E83CBB1656BA5A8AFA3FA00BA849FF5A43EB6F49F519D4B67BC64B0C40",
@@ -40857,6 +41172,21 @@
     "lastSeen": "2026-12-11T08:35:34Z",
     "confidence": 0.8,
     "expiresUtc": "2028-06-11T08:35:34Z"
+  },
+  {
+    "sha256": "1E41DDC1C1DEED717219EC6B851B721BF3EB37545BD9A210CFDFCFBF07D272AF",
+    "family": "AMOS",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: AMOS. First seen: 2026-12-26T00:53:27Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T00:53:27Z",
+    "lastSeen": "2026-12-26T00:53:27Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T00:53:27Z"
   },
   {
     "sha256": "1E43A3688CF924B238E50E78B75F1CC95383440824D527B555FB38DDA821DEF5",
@@ -42811,6 +43141,21 @@
     "expiresUtc": "2027-09-15T02:46:35Z"
   },
   {
+    "sha256": "1FB551A04836798AF81FE6A5F8D343E82C9CC37D21FEF57E81E26EE6E10D7ECB",
+    "family": "Unknown malware",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown malware. First seen: 2026-12-26T08:20:45Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T08:20:45Z",
+    "lastSeen": "2026-12-26T08:20:45Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T08:20:45Z"
+  },
+  {
     "sha256": "1FBB59C4A66DA66EA1E351A92091A20E136020E7C86EF57C720FB51DC48F8398",
     "family": "AsyncRAT",
     "severity": "Critical",
@@ -43410,6 +43755,21 @@
     "lastSeen": "2026-12-03T21:24:39Z",
     "confidence": 0.95,
     "expiresUtc": "2028-06-03T21:24:39Z"
+  },
+  {
+    "sha256": "20245A4BBAC515C76AB60CCD42C634E4FFD434542044B0F2DF9E976ADC6ED50F",
+    "family": "Unknown Loader",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown Loader. First seen: 2026-12-26T12:10:10Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T12:10:10Z",
+    "lastSeen": "2026-12-26T12:10:10Z",
+    "confidence": 0.8,
+    "expiresUtc": "2028-06-26T12:10:10Z"
   },
   {
     "sha256": "202C71CCCC63A9BAD0C94B898A6447C2723724C7C534BFB7F2143EB6A50A2196",
@@ -45122,6 +45482,21 @@
     "expiresUtc": "2028-02-26T12:12:50Z"
   },
   {
+    "sha256": "21739F6C45A49E66C6F3006E6E8EC1E73A1CF89A859D31214CDC659724889238",
+    "family": "Unknown malware",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown malware. First seen: 2026-12-26T08:21:09Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T08:21:09Z",
+    "lastSeen": "2026-12-26T08:21:09Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T08:21:09Z"
+  },
+  {
     "sha256": "217963B2244460BB91BF0855C91D5C31CAE99B7B7051D4DFC8BD42196CF6F932",
     "family": "Unknown malware",
     "severity": "Critical",
@@ -45993,6 +46368,21 @@
     "expiresUtc": "2027-05-24T15:23:39Z"
   },
   {
+    "sha256": "2217098D7673BA8F209C805358DE6F1CE10F3C9E3A0A6B48B588637E9A512B40",
+    "family": "Unknown Stealer",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown Stealer. First seen: 2026-12-26T08:19:33Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T08:19:33Z",
+    "lastSeen": "2026-12-26T08:19:33Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T08:19:33Z"
+  },
+  {
     "sha256": "221A952E48AFC5CF131B68D016EB83A5649BC5FE442DF600EEC162FC83796C9A",
     "family": "Unknown malware",
     "severity": "Critical",
@@ -46625,6 +47015,21 @@
     "expiresUtc": "2028-03-22T22:51:44Z"
   },
   {
+    "sha256": "229D382EA3DB48FD739317A3E26355CF980DDB494FB391CA895E3660E2EBC9A5",
+    "family": "Mirai",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Mirai. First seen: 2026-12-26T12:10:10Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T12:10:10Z",
+    "lastSeen": "2026-12-26T12:10:10Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T12:10:10Z"
+  },
+  {
     "sha256": "229E82F6663936D880F5CA8A033A75CF773795FC25F8DABF1093705F60F448DC",
     "family": "XWorm",
     "severity": "Critical",
@@ -47209,6 +47614,21 @@
     "lastSeen": "2026-12-17T15:37:46Z",
     "confidence": 0.8,
     "expiresUtc": "2028-06-17T15:37:46Z"
+  },
+  {
+    "sha256": "2319D1B23EE545959B1C93ED5870010384B9F653C68A01136DFCC9DB3E72DDA5",
+    "family": "Mirai",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Mirai. First seen: 2026-12-26T11:58:05Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T11:58:05Z",
+    "lastSeen": "2026-12-26T11:58:05Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T11:58:05Z"
   },
   {
     "sha256": "23264F92AEF4B38644444289AC2F294C65EFA86309328F4E795406C3E7285F1C",
@@ -48381,6 +48801,21 @@
     "expiresUtc": "2028-06-11T17:35:51Z"
   },
   {
+    "sha256": "242D0C4067F5A91CD46C29F115050119C42F2DAC0456BBAD2B3C89903C14F421",
+    "family": "Recent",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Recent. First seen: 2026-12-26T08:45:05Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T08:45:05Z",
+    "lastSeen": "2026-12-26T08:45:05Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T08:45:05Z"
+  },
+  {
     "sha256": "24318485F3C97A789D2285DCAA53171CCB90CFC5C7E753A5197FE0D78291DB9D",
     "family": "Unknown malware",
     "severity": "Critical",
@@ -49160,6 +49595,21 @@
     "lastSeen": "2026-04-04T23:18:33Z",
     "confidence": 0.95,
     "expiresUtc": "2027-10-04T23:18:33Z"
+  },
+  {
+    "sha256": "24B89561B65BCE22834EE5884BD300F62377FEED81D6E767DCF852167EACB179",
+    "family": "Mirai",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Mirai. First seen: 2026-12-26T11:54:06Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T11:54:06Z",
+    "lastSeen": "2026-12-26T11:54:06Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T11:54:06Z"
   },
   {
     "sha256": "24BA14C4FF4D6211721ECB091F4AF6BD8419BD6DE3589897540641DD2D810537",
@@ -52659,6 +53109,21 @@
     "expiresUtc": "2028-06-14T16:38:55Z"
   },
   {
+    "sha256": "273A35862626EE712951850F4934F43F4BB93E7DA53E8088B9ED344EF7A1A68E",
+    "family": "Unknown Stealer",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown Stealer. First seen: 2026-12-26T08:19:34Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T08:19:34Z",
+    "lastSeen": "2026-12-26T08:19:34Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T08:19:34Z"
+  },
+  {
     "sha256": "273D519897E3E2802F43811AD526B41DCF4F7CF1B6AF5C7D9CE40491F5EF9FEB",
     "family": "Coinminer",
     "severity": "Critical",
@@ -53687,12 +54152,13 @@
     "evidence": "ThreatFox IOC: Unknown RAT. First seen: 2026-12-25T09:36:05Z.",
     "source": "ThreatFox",
     "sources": [
+      "MalwareBazaar",
       "ThreatFox"
     ],
     "firstSeen": "2026-12-24T11:09:35Z",
-    "lastSeen": "2026-12-25T09:36:05Z",
+    "lastSeen": "2026-12-26T00:01:50Z",
     "confidence": 0.95,
-    "expiresUtc": "2028-06-25T09:36:05Z"
+    "expiresUtc": "2028-06-26T00:01:50Z"
   },
   {
     "sha256": "28395B936574D30A1ECD3B6A4DB2C37E8602B0BDFD4772C48E78FFCC626EE278",
@@ -55394,6 +55860,21 @@
     "expiresUtc": "2027-08-27T14:04:26Z"
   },
   {
+    "sha256": "2952249196B17EF1706AFE4B99721D0615DB443C89033A332C83BC9664F4F090",
+    "family": "Unknown malware",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown malware. First seen: 2026-12-25T16:50:40Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-25T16:50:40Z",
+    "lastSeen": "2026-12-25T16:50:40Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-25T16:50:40Z"
+  },
+  {
     "sha256": "29588682B7FA9E01F05B1AA5EE2059F9967C2B711F0CF41B3E340CE01F105E8F",
     "family": "HijackLoader",
     "severity": "Critical",
@@ -55977,6 +56458,21 @@
     "lastSeen": "2026-11-13T05:56:30Z",
     "confidence": 0.95,
     "expiresUtc": "2028-05-14T05:56:30Z"
+  },
+  {
+    "sha256": "29BD1B7367EBBF9E118D95BCDEE21E03ACC8BF7C181522910467D3F0CF219E37",
+    "family": "Unknown Stealer",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown Stealer. First seen: 2026-12-26T08:19:30Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T08:19:30Z",
+    "lastSeen": "2026-12-26T07:09:32Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T07:09:32Z"
   },
   {
     "sha256": "29BDAE0AA26B6ED72A2CE493FCB07B1464EE00FC3DD88F2F07F47C63AA8E0113",
@@ -59624,6 +60120,21 @@
     "expiresUtc": "2028-05-23T10:26:34Z"
   },
   {
+    "sha256": "2C2CF3F2449F1904B959863BBD3DB6D3E5A47F79CAA22F0370D042517BB33EB2",
+    "family": "Unknown malware",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown malware. First seen: 2026-12-25T15:12:25Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-25T15:12:25Z",
+    "lastSeen": "2026-12-25T15:12:25Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-25T15:12:25Z"
+  },
+  {
     "sha256": "2C2D4566F4176AEA2BEDDF26BC1D4148C10A8C818E9234F0F79AB534C6D20A28",
     "family": "Unknown malware",
     "severity": "Critical",
@@ -60314,6 +60825,21 @@
     "expiresUtc": "2027-11-19T17:29:37Z"
   },
   {
+    "sha256": "2CB3D631FC860F3269ECE6116EE3C078DFA8A749D858CDE2BE832B799D929027",
+    "family": "Unknown malware",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown malware. First seen: 2026-12-25T15:12:25Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-25T15:12:25Z",
+    "lastSeen": "2026-12-25T15:12:25Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-25T15:12:25Z"
+  },
+  {
     "sha256": "2CB669A1D18020F2D01DB5912FED512D0E2D8E1AE361A07C48F2728FEEEDBC80",
     "family": "Unknown malware",
     "severity": "Critical",
@@ -60927,6 +61453,21 @@
     "lastSeen": "2026-09-25T13:51:15Z",
     "confidence": 0.95,
     "expiresUtc": "2028-03-26T13:51:15Z"
+  },
+  {
+    "sha256": "2D36DE88C1DA1A7252541DF39B4E36F4955ED62DE1AA31A62EED4BB80AE84237",
+    "family": "Recent",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Recent. First seen: 2026-12-26T08:41:36Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T08:41:36Z",
+    "lastSeen": "2026-12-26T08:41:36Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T08:41:36Z"
   },
   {
     "sha256": "2D372EBEE0D9A489CE1E28C0E31C697A5EC72F034A7F720371350891FCDD76FD",
@@ -63900,6 +64441,21 @@
     "expiresUtc": "2028-04-26T14:25:11Z"
   },
   {
+    "sha256": "2F585CDD4A5553E97C046CB3B2812E7C25ED47508B1B1CFEEC11E9CF7B62F5F8",
+    "family": "Unknown Loader",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown Loader. First seen: 2026-12-25T15:12:21Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-25T15:12:21Z",
+    "lastSeen": "2026-12-25T15:12:21Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-25T15:12:21Z"
+  },
+  {
     "sha256": "2F598684088C888F5DA4DCAF8FD2327ECFFEB28F72556DD5737A39B29A265442",
     "family": "Unknown malware",
     "severity": "Critical",
@@ -64048,6 +64604,21 @@
     "lastSeen": "2026-12-14T23:35:46Z",
     "confidence": 0.8,
     "expiresUtc": "2028-06-14T23:35:46Z"
+  },
+  {
+    "sha256": "2F80ECDFCE7CF2A06B7F6E3645D7EAE39B3E156EC17A59EFBA3F0AD2FBC4FA5C",
+    "family": "AMOS",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: AMOS. First seen: 2026-12-26T01:18:27Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T01:18:27Z",
+    "lastSeen": "2026-12-26T01:18:27Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T01:18:27Z"
   },
   {
     "sha256": "2F8CB006B828020E2E67FDF2F29287CC71805DCB798D3CD7B2E9D925CB242A81",
@@ -64588,6 +65159,21 @@
     "lastSeen": "2026-01-25T14:05:09Z",
     "confidence": 0.95,
     "expiresUtc": "2027-07-27T14:05:09Z"
+  },
+  {
+    "sha256": "3002A302676E2A7EA775AF9554BD8E23560A7764A633C208D02B104C1D5DDD28",
+    "family": "Mirai",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Mirai. First seen: 2026-12-26T08:45:16Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T08:45:16Z",
+    "lastSeen": "2026-12-26T08:45:16Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T08:45:16Z"
   },
   {
     "sha256": "30038924EA6014377D6E6C0626620BB1C87BBE98EABD1664BB7E10BE38580CC0",
@@ -67036,6 +67622,21 @@
     "expiresUtc": "2027-03-21T11:30:15Z"
   },
   {
+    "sha256": "31D2A2AFCE5F3541EC2B127573A4BE3029076BB511309EF20A5FEBC3C4D9FD1B",
+    "family": "Unknown malware",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown malware. First seen: 2026-12-26T08:21:04Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T08:21:04Z",
+    "lastSeen": "2026-12-26T08:21:04Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T08:21:04Z"
+  },
+  {
     "sha256": "31DC572984BE0C27E1387DDDA3394B4243BA96D0A2CA1EFAC4891948EEE8F3D4",
     "family": "XWorm",
     "severity": "Critical",
@@ -67246,6 +67847,21 @@
     "expiresUtc": "2027-01-30T12:15:38Z"
   },
   {
+    "sha256": "320F57316B750AD2319238079D652BEB5694098328CCF305BCD7566DB86A7D11",
+    "family": "AMOS",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: AMOS. First seen: 2026-12-26T00:30:36Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T00:30:36Z",
+    "lastSeen": "2026-12-26T00:30:36Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T00:30:36Z"
+  },
+  {
     "sha256": "321BEA894F8F2643913F162F7E85B96AF09496CF4E0DB9BBFDAEBF923600EE10",
     "family": "Unknown malware",
     "severity": "Critical",
@@ -67289,6 +67905,21 @@
     "lastSeen": "2026-10-06T07:54:25Z",
     "confidence": 0.95,
     "expiresUtc": "2028-04-06T07:54:25Z"
+  },
+  {
+    "sha256": "321FEA296C7D9722CFF04BD7A9B8FF4C04CC0C867A32A19B23E56C3EB90311A5",
+    "family": "Recent",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Recent. First seen: 2026-12-26T11:54:09Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T11:54:09Z",
+    "lastSeen": "2026-12-26T11:54:09Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T11:54:09Z"
   },
   {
     "sha256": "32251AA4F90717BEBA5862A483A9D2E329A52219ED59BC5FD03D822EA5D6CA6D",
@@ -70381,6 +71012,21 @@
     "lastSeen": "2025-09-06T17:24:25Z",
     "confidence": 0.95,
     "expiresUtc": "2027-03-08T17:24:25Z"
+  },
+  {
+    "sha256": "34475A814870344AB4E3F8D50236854C3EFF4A5A80CF69473F0944C1F0F76786",
+    "family": "Unknown malware",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown malware. First seen: 2026-12-26T08:23:17Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T08:23:17Z",
+    "lastSeen": "2026-12-26T08:23:17Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T08:23:17Z"
   },
   {
     "sha256": "34475EEC82BDD8F4541520FBA778B2A3F4FF8905587F5109942E7B9D31478C20",
@@ -78250,6 +78896,21 @@
     "expiresUtc": "2028-06-04T18:33:51Z"
   },
   {
+    "sha256": "39FB78E296615EE08BFF49BF023A7720C4E8AF2825E13627E902C57F16745E85",
+    "family": "Mirai",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Mirai. First seen: 2026-12-26T09:46:52Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T09:46:52Z",
+    "lastSeen": "2026-12-26T09:46:52Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T09:46:52Z"
+  },
+  {
     "sha256": "39FC4DDC2FE935D02A2B02CF23F9A792D487AFE9AB03AC29A3B1DC88D9445D4D",
     "family": "Unknown malware",
     "severity": "Critical",
@@ -78505,6 +79166,21 @@
     "expiresUtc": "2028-05-01T08:18:37Z"
   },
   {
+    "sha256": "3A1FFB1A5155AA86D53DAFF2A5E94593CEEF209AED131DD00C781D8AC08C8E1B",
+    "family": "Unknown Stealer",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown Stealer. First seen: 2026-12-26T08:19:36Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T08:19:36Z",
+    "lastSeen": "2026-12-26T08:19:36Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T08:19:36Z"
+  },
+  {
     "sha256": "3A20E1D037CB3C043799FEA6FB2C954911FE75BA4568F365E51C5BD178CE6A74",
     "family": "RemcosRAT",
     "severity": "Critical",
@@ -78623,6 +79299,21 @@
     "lastSeen": "2026-12-22T18:07:32Z",
     "confidence": 0.92,
     "expiresUtc": "2028-06-22T18:07:32Z"
+  },
+  {
+    "sha256": "3A37615CFEEA1273B2A8B0F05807CB39E3CE13DB25FC675B25DE89146F2FD656",
+    "family": "AMOS",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: AMOS. First seen: 2026-12-26T00:39:29Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T00:39:29Z",
+    "lastSeen": "2026-12-26T00:39:29Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T00:39:29Z"
   },
   {
     "sha256": "3A3A78D1F2FDCB5F3F538E3A687316002FA6D0FBBE809BB40BA30E1B33FC7F5D",
@@ -79883,6 +80574,22 @@
     "lastSeen": "2026-05-15T08:46:51Z",
     "confidence": 0.95,
     "expiresUtc": "2027-11-14T08:46:51Z"
+  },
+  {
+    "sha256": "3B2B418C7DA6FF57B31B6FA08EC8042424D7D4FD8D355A7D909EAB4D398ABBB9",
+    "family": "Unknown malware",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown malware. First seen: 2026-12-26T09:24:05Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "MalwareBazaar",
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T09:24:02Z",
+    "lastSeen": "2026-12-26T09:24:05Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T09:24:05Z"
   },
   {
     "sha256": "3B32CD39C234D57D6A0017A973F2FC08BE2AA6AA42A1D4115FDEFCE6D3E50B5F",
@@ -82933,6 +83640,21 @@
     "expiresUtc": "2028-06-10T09:35:37Z"
   },
   {
+    "sha256": "3D7DDA3E942035135538BC8602DA0B6F2A4679C97BDC22C085333B66429AA95E",
+    "family": "Mirai",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Mirai. First seen: 2026-12-26T08:21:52Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T08:21:52Z",
+    "lastSeen": "2026-12-26T08:21:52Z",
+    "confidence": 0.93,
+    "expiresUtc": "2028-06-26T08:21:52Z"
+  },
+  {
     "sha256": "3D8753A8954A390CB521ABFD54EB61F35C554AEDDBDB4C14CDD397D153CC00A6",
     "family": "Recent",
     "severity": "Critical",
@@ -83426,6 +84148,21 @@
     "lastSeen": "2026-12-14T17:35:46Z",
     "confidence": 0.8,
     "expiresUtc": "2028-06-14T17:35:46Z"
+  },
+  {
+    "sha256": "3DEE421C75BB1357E6699D2DF8E881246DDD2163A93677857841C5D8972BF9AB",
+    "family": "Mirai",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Mirai. First seen: 2026-12-26T08:42:27Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T08:42:27Z",
+    "lastSeen": "2026-12-26T08:42:27Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T08:42:27Z"
   },
   {
     "sha256": "3DF1C2D8CB6357DEC23FFE7083D6058C300419519EE7B34EFCFBA3A0384EA08B",
@@ -84523,6 +85260,21 @@
     "expiresUtc": "2027-07-22T08:48:16Z"
   },
   {
+    "sha256": "3EF635760A001E0A84F183538A53ACE9DA18D0EDB4B6E07ADB03A9BE10D2A446",
+    "family": "Unknown malware",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown malware. First seen: 2026-12-26T08:21:05Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T08:21:05Z",
+    "lastSeen": "2026-12-26T08:21:05Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T08:21:05Z"
+  },
+  {
     "sha256": "3EFB4E694A0B405F236F4AEAC06D1419795858710BE62FC85ECE2444E6EE9F2E",
     "family": "Recent",
     "severity": "Critical",
@@ -85408,6 +86160,21 @@
     "expiresUtc": "2028-04-14T15:15:54Z"
   },
   {
+    "sha256": "3FA7F56B427472490699EA3C01D24F562E515FE361ACBCB3B3A98E1FF3E5E58C",
+    "family": "Unknown malware",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown malware. First seen: 2026-12-26T00:48:27Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T00:48:27Z",
+    "lastSeen": "2026-12-26T00:48:27Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T00:48:27Z"
+  },
+  {
     "sha256": "3FAC4942B8C7461044DE38BDC07FDB7E7F21A70C51434F1248E9C5B85E657E02",
     "family": "AgentTesla",
     "severity": "Critical",
@@ -86247,6 +87014,21 @@
     "lastSeen": "2026-12-11T17:36:06Z",
     "confidence": 0.8,
     "expiresUtc": "2028-06-11T17:36:06Z"
+  },
+  {
+    "sha256": "4050500414BE85986F1F8313A18EAD21A2F500B226DA0BF91CEA244F8C5F2AEC",
+    "family": "Mirai",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Mirai. First seen: 2026-12-26T09:58:03Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T09:58:03Z",
+    "lastSeen": "2026-12-26T09:58:03Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T09:58:03Z"
   },
   {
     "sha256": "4051C4408B4D03DA0348A2C98478FEA0CB43A3CA8989F88B15D87753F514B8FC",
@@ -87268,6 +88050,21 @@
     "lastSeen": "2026-12-20T09:34:28Z",
     "confidence": 1.0,
     "expiresUtc": "2028-06-20T09:34:28Z"
+  },
+  {
+    "sha256": "40F34F9653D71F43E1A38E731D0A6090EE0BCE22228BBC73DD1612AF4539B578",
+    "family": "Unknown malware",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown malware. First seen: 2026-12-25T15:39:30Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-25T15:39:30Z",
+    "lastSeen": "2026-12-25T15:39:30Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-25T15:39:30Z"
   },
   {
     "sha256": "40F4A30CD28C187866AE2460B37A01E1BF8E1E4CB225AFB7DB7E962E6FBA908A",
@@ -89524,6 +90321,21 @@
     "expiresUtc": "2028-04-26T07:45:51Z"
   },
   {
+    "sha256": "42B8E6A947719702E2394BA321937F153616CF817259B70DF191608F5B7D7C52",
+    "family": "Recent",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Recent. First seen: 2026-12-26T08:41:43Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T08:41:43Z",
+    "lastSeen": "2026-12-26T08:41:43Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T08:41:43Z"
+  },
+  {
     "sha256": "42CBB38E05E11AB86AEAA32EF1CDFA1CAC0F9A33A44329DC5D6C10468AD66642",
     "family": "Formbook",
     "severity": "Critical",
@@ -90077,6 +90889,21 @@
     "lastSeen": "2026-12-14T11:52:18Z",
     "confidence": 0.95,
     "expiresUtc": "2028-06-14T11:52:18Z"
+  },
+  {
+    "sha256": "4336BFEFF08881EE5B171FFC6FAB43EE4F17396D9B2C5770B68EAC1C48B9AA85",
+    "family": "Recent",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Recent. First seen: 2026-12-26T08:41:31Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T08:41:31Z",
+    "lastSeen": "2026-12-26T08:41:31Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T08:41:31Z"
   },
   {
     "sha256": "433AD6B202E3C8EB7E9A1066279E95BF82C9B86962312064940ACD00D1C6CF38",
@@ -91083,6 +91910,21 @@
     "lastSeen": "2026-10-04T16:58:47Z",
     "confidence": 0.95,
     "expiresUtc": "2028-04-04T16:58:47Z"
+  },
+  {
+    "sha256": "43D9CD9C8ED741068A4E817B2EF8DBDCB6893BB404DB3248505E0D53F1B4320C",
+    "family": "Unknown malware",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown malware. First seen: 2026-12-26T08:21:43Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T08:21:43Z",
+    "lastSeen": "2026-12-26T08:21:43Z",
+    "confidence": 0.8,
+    "expiresUtc": "2028-06-26T08:21:43Z"
   },
   {
     "sha256": "43DE6AF8CDD13F4E8106F4B21C8B9D8A3A84092B93B1B47FAA031DB86E2DAC2B",
@@ -93683,6 +94525,21 @@
     "expiresUtc": "2027-01-08T03:58:00Z"
   },
   {
+    "sha256": "45E66F43975D7D57F6F4AA4B75CFE5A33EBE5FCB8A3A18489F42621C206C5D13",
+    "family": "Mirai",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Mirai. First seen: 2026-12-26T08:45:25Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T08:45:25Z",
+    "lastSeen": "2026-12-26T08:45:25Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T08:45:25Z"
+  },
+  {
     "sha256": "45ED72F01686BF6E66B40A9291C1C094614E60FF5FDF6576895ECEE64518C8A6",
     "family": "NetSupport",
     "severity": "Critical",
@@ -93938,6 +94795,36 @@
     "expiresUtc": "2027-06-01T19:34:06Z"
   },
   {
+    "sha256": "461A6C1949668A347E916EEDED8E3EA95C4C8B628B0014EB036BC0E5002FC470",
+    "family": "Recent",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Recent. First seen: 2026-12-26T08:42:07Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T08:42:07Z",
+    "lastSeen": "2026-12-26T08:42:07Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T08:42:07Z"
+  },
+  {
+    "sha256": "461BB46D956AC92C61EEEEAEC26E2149C75AF331646E3D007F5A8C783D8B0930",
+    "family": "Unknown Stealer",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown Stealer. First seen: 2026-12-26T08:19:33Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T08:19:33Z",
+    "lastSeen": "2026-12-26T08:19:33Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T08:19:33Z"
+  },
+  {
     "sha256": "461F8AB06A9BD0A09EC335B81AC676E1B868C295592ABE44EDF5C5E1F693639E",
     "family": "AsyncRAT",
     "severity": "Critical",
@@ -94176,6 +95063,21 @@
     "lastSeen": "2026-12-08T20:35:46Z",
     "confidence": 0.8,
     "expiresUtc": "2028-06-08T20:35:46Z"
+  },
+  {
+    "sha256": "46549315FD73E4C6E37815656C7C0466EA7D45148B44D2261756D7D918BFCECA",
+    "family": "Unknown Loader",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown Loader. First seen: 2026-12-26T12:10:08Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T12:10:08Z",
+    "lastSeen": "2026-12-26T12:10:08Z",
+    "confidence": 0.8,
+    "expiresUtc": "2028-06-26T12:10:08Z"
   },
   {
     "sha256": "46560E81655B4F0021D193D25208C17663521B9E58433526A0742B5DD7C4A1A9",
@@ -95543,6 +96445,21 @@
     "expiresUtc": "2028-05-25T11:09:14Z"
   },
   {
+    "sha256": "475E17AF80E2D7E9D2F28A0DBA84FA837AED05F8D76F818C77B5930C4219D53E",
+    "family": "Mirai",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Mirai. First seen: 2026-12-26T08:41:33Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T08:41:33Z",
+    "lastSeen": "2026-12-26T08:41:33Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T08:41:33Z"
+  },
+  {
     "sha256": "4761FBDFDB609BA22E96717A3E03D056C316B4ECF68DB8D6FF238BCD002B7D65",
     "family": "Formbook",
     "severity": "Critical",
@@ -96610,6 +97527,21 @@
     "expiresUtc": "2027-02-23T19:56:19Z"
   },
   {
+    "sha256": "483A45026E0E637B3E28C4CF235653127232053E87D054410A8396499ACBA3DA",
+    "family": "XMRIG",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: XMRIG. First seen: 2026-12-26T12:10:14Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T12:10:14Z",
+    "lastSeen": "2026-12-26T12:10:14Z",
+    "confidence": 0.92,
+    "expiresUtc": "2028-06-26T12:10:14Z"
+  },
+  {
     "sha256": "4840BAA9FDBAB8117B121B270FDF7918362A066DCAEAE5805C929E1B592E314B",
     "family": "GuLoader",
     "severity": "Critical",
@@ -96683,6 +97615,21 @@
     "lastSeen": "2026-09-09T13:17:11Z",
     "confidence": 0.95,
     "expiresUtc": "2028-03-10T13:17:11Z"
+  },
+  {
+    "sha256": "484F30D8E1DA9FC87326E5C6C2D9AD89976A1A2AA05500CCF46559CF937C6BDE",
+    "family": "Unknown malware",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown malware. First seen: 2026-12-25T15:12:24Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-25T15:12:24Z",
+    "lastSeen": "2026-12-25T15:12:24Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-25T15:12:24Z"
   },
   {
     "sha256": "48549A8D93A45A06EC994A5586A0FDD4E931A11D67D0474B605E064687E473BB",
@@ -97707,6 +98654,21 @@
     "expiresUtc": "2028-02-10T07:02:58Z"
   },
   {
+    "sha256": "4912D8DC5F1F996BBF8F95B4C62EE8255012516BF1AD277BF6D4925073E5D05A",
+    "family": "Recent",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Recent. First seen: 2026-12-26T09:00:11Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T09:00:11Z",
+    "lastSeen": "2026-12-26T09:00:11Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T09:00:11Z"
+  },
+  {
     "sha256": "4915BB8FDE36527A6D5C86E902F72F349BA7EAAAABBCF960948DA5BFF98B07F3",
     "family": "Unknown malware",
     "severity": "Critical",
@@ -97915,6 +98877,21 @@
     "lastSeen": "2026-12-20T14:37:59Z",
     "confidence": 1.0,
     "expiresUtc": "2028-06-20T14:37:59Z"
+  },
+  {
+    "sha256": "494501B554214534D049F79AB2D4ED008D8FE3500B2DFE0B3B15EF7A3FA01D19",
+    "family": "Unknown Stealer",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown Stealer. First seen: 2026-12-26T08:21:22Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T08:21:22Z",
+    "lastSeen": "2026-12-26T08:21:22Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T08:21:22Z"
   },
   {
     "sha256": "49494F29C02AD372F888B3669595FB189E248B29FCC1D35A3E2BE2E57D787FBD",
@@ -99943,6 +100920,21 @@
     "expiresUtc": "2028-06-10T02:35:37Z"
   },
   {
+    "sha256": "4AECA4E6869C2BE9583CE73D20B51C38233A1DC5DE148F899478BFB44AED90A9",
+    "family": "AMOS",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: AMOS. First seen: 2026-12-26T01:20:03Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T01:20:03Z",
+    "lastSeen": "2026-12-26T01:20:03Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T01:20:03Z"
+  },
+  {
     "sha256": "4AF076E727EBCC5C80BA157A68F08CE0D5E1277208082F2504F18F8203C1C7B4",
     "family": "Unknown malware",
     "severity": "Critical",
@@ -100286,6 +101278,21 @@
     "lastSeen": "2025-09-05T15:50:13Z",
     "confidence": 0.95,
     "expiresUtc": "2027-03-07T15:50:13Z"
+  },
+  {
+    "sha256": "4B22A1BA9500B474FD819A37BC9F0D6A78017B1364F407B9D68AFDE6522D1CF5",
+    "family": "Unknown malware",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown malware. First seen: 2026-12-26T08:19:23Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T08:19:23Z",
+    "lastSeen": "2026-12-26T08:19:23Z",
+    "confidence": 0.8,
+    "expiresUtc": "2028-06-26T08:19:23Z"
   },
   {
     "sha256": "4B2CE323F3EEF892D7FDC6A89419B2593B7557A7E8873FA196F6E01648AA67C0",
@@ -101489,6 +102496,21 @@
     "lastSeen": "2026-12-24T16:33:57Z",
     "confidence": 0.95,
     "expiresUtc": "2028-06-24T16:33:57Z"
+  },
+  {
+    "sha256": "4C76A35633863D9C7BF807B5E18B35C3880D80663B66172EDCA9218A4D14FE06",
+    "family": "Recent",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Recent. First seen: 2026-12-26T08:41:54Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T08:41:54Z",
+    "lastSeen": "2026-12-26T08:41:54Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T08:41:54Z"
   },
   {
     "sha256": "4C7A04F71EFCB81341BDC358A6323141EEFCE094E460A773FF67D98B3511D116",
@@ -104567,6 +105589,21 @@
     "expiresUtc": "2028-06-14T13:35:56Z"
   },
   {
+    "sha256": "4EA32D293D91B04E8953A1FF98BFC4D7DE04C32290334F8A915F308EF79B1096",
+    "family": "Mirai",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Mirai. First seen: 2026-12-26T12:10:12Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T12:10:12Z",
+    "lastSeen": "2026-12-26T12:10:12Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T12:10:12Z"
+  },
+  {
     "sha256": "4EA3DCAE4200924FA63545AC4DD525277B7C1287D6B1EC0297AE577DA6D5A032",
     "family": "Vidar",
     "severity": "Critical",
@@ -104640,6 +105677,21 @@
     "lastSeen": "2026-12-13T11:35:41Z",
     "confidence": 0.8,
     "expiresUtc": "2028-06-13T11:35:41Z"
+  },
+  {
+    "sha256": "4EC1848575CE8EB7A3DB67C3ACAD4CE83939E6FC73BFB87ABC942A15CB0D095A",
+    "family": "AMOS",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: AMOS. First seen: 2026-12-26T00:34:59Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T00:34:59Z",
+    "lastSeen": "2026-12-26T00:34:59Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T00:34:59Z"
   },
   {
     "sha256": "4EC5140078C60BE50CD71FB0C00A6C60072C70388CDEA712D7680EE748C655C5",
@@ -106758,6 +107810,21 @@
     "expiresUtc": "2028-05-03T13:36:28Z"
   },
   {
+    "sha256": "50D0A47B7AECC1631EBA662D9055ABDA10DDD7D6268DB19138668051F3BCA804",
+    "family": "Unknown malware",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown malware. First seen: 2026-12-25T15:12:27Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-25T15:12:27Z",
+    "lastSeen": "2026-12-25T15:12:27Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-25T15:12:27Z"
+  },
+  {
     "sha256": "50D2DD5E088159A1DD05625EEE5D09C1C009567DAB4FF41CD3DF693092E2E551",
     "family": "Unknown malware",
     "severity": "Critical",
@@ -107028,6 +108095,21 @@
     "lastSeen": "2026-12-17T12:27:05Z",
     "confidence": 0.95,
     "expiresUtc": "2028-06-17T12:27:05Z"
+  },
+  {
+    "sha256": "50EEC16236D10757816A5D72FF164FC667465F21B3E582FF0A891551D4A0D472",
+    "family": "Mirai",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Mirai. First seen: 2026-12-26T11:54:18Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T11:54:18Z",
+    "lastSeen": "2026-12-26T11:54:18Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T11:54:18Z"
   },
   {
     "sha256": "50F186DC7714B57358E8CA1FD135D2AE28A10AA41A25C34009E7392655A5FB4F",
@@ -109851,6 +110933,21 @@
     "expiresUtc": "2028-02-13T07:24:14Z"
   },
   {
+    "sha256": "5334B9EB40C38E23D17E047ED0EBB2CB5C435C41CE3208146BE40DEF425E460C",
+    "family": "Recent",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Recent. First seen: 2026-12-26T10:40:57Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T10:40:57Z",
+    "lastSeen": "2026-12-26T10:40:57Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T10:40:57Z"
+  },
+  {
     "sha256": "5336AB39582BFFDA163D1EEAAC4B51BA74BC81794772E47A7E780080E6367F39",
     "family": "Unknown malware",
     "severity": "Critical",
@@ -111398,6 +112495,21 @@
     "expiresUtc": "2028-06-09T09:51:24Z"
   },
   {
+    "sha256": "5490EC85EDC02C20787331004A166CA8DE5776CD3B4D78F1523C45A0A8404CB0",
+    "family": "Unknown Stealer",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown Stealer. First seen: 2026-12-26T08:19:30Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T08:19:30Z",
+    "lastSeen": "2026-12-26T07:09:33Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T07:09:33Z"
+  },
+  {
     "sha256": "54A0991EF3D0E81D8B3225E8569E9A28596E27C50C7FE64B11405C1119CA2A5A",
     "family": "Mirai",
     "severity": "Critical",
@@ -112026,6 +113138,21 @@
     "lastSeen": "2026-12-24T01:00:44Z",
     "confidence": 1.0,
     "expiresUtc": "2028-06-24T01:00:44Z"
+  },
+  {
+    "sha256": "55400CD1391B4D30A842CC62B665D8827F322655D9341E2BC552BD9A61B78541",
+    "family": "Remo",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Remo. First seen: 2026-12-26T07:52:53Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T07:52:53Z",
+    "lastSeen": "2026-12-26T07:52:53Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T07:52:53Z"
   },
   {
     "sha256": "5540A9DD4C3B418E404A7581C27002815BFB6010040CFAAF12E4A4FF102E5A42",
@@ -114031,12 +115158,13 @@
     "evidence": "ThreatFox IOC: Unknown RAT. First seen: 2026-12-25T09:36:09Z.",
     "source": "ThreatFox",
     "sources": [
+      "MalwareBazaar",
       "ThreatFox"
     ],
     "firstSeen": "2026-12-24T11:09:36Z",
-    "lastSeen": "2026-12-25T09:36:09Z",
+    "lastSeen": "2026-12-26T00:01:56Z",
     "confidence": 0.95,
-    "expiresUtc": "2028-06-25T09:36:09Z"
+    "expiresUtc": "2028-06-26T00:01:56Z"
   },
   {
     "sha256": "56C1F7F57B3EDE16315B84735BEF589DF8C00804D194F726489BB053AF9DBF9A",
@@ -114999,6 +116127,21 @@
     "expiresUtc": "2028-06-14T05:36:05Z"
   },
   {
+    "sha256": "57ACAC1B86A9530FBA0E702B1EE19B63A1A9BFE5279DA007FB7FB0F6A298312D",
+    "family": "Unknown Stealer",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown Stealer. First seen: 2026-12-26T08:19:24Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T08:19:24Z",
+    "lastSeen": "2026-12-26T08:19:24Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T08:19:24Z"
+  },
+  {
     "sha256": "57AE7E21D7B0D9E992C0B5DA6E80C50B94C1EFDD3A1E0C9BA0E257832E3709D0",
     "family": "njrat",
     "severity": "Critical",
@@ -115345,6 +116488,21 @@
     "expiresUtc": "2028-06-13T12:35:57Z"
   },
   {
+    "sha256": "57F4E6F08A80430E33B0742286EF6F05A91BD6ABF8B624173919636DDF04C919",
+    "family": "Recent",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Recent. First seen: 2026-12-26T11:54:21Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T11:54:21Z",
+    "lastSeen": "2026-12-26T11:54:21Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T11:54:21Z"
+  },
+  {
     "sha256": "57F5541856C3647C11C1F5A0686686FEDEF11F58A869BC5A0162F9842A4207BB",
     "family": "AMOS",
     "severity": "Critical",
@@ -115478,6 +116636,21 @@
     "lastSeen": "2026-12-21T15:55:32Z",
     "confidence": 0.8,
     "expiresUtc": "2028-06-21T15:55:32Z"
+  },
+  {
+    "sha256": "58027C80C6502327863DDCA28C31D352E5707F5903340B9E6CCC0997FCB9631D",
+    "family": "BLINDINGCAN",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: BLINDINGCAN. First seen: 2026-12-25T15:12:35Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-25T15:12:35Z",
+    "lastSeen": "2026-12-25T15:12:35Z",
+    "confidence": 0.8,
+    "expiresUtc": "2028-06-25T15:12:35Z"
   },
   {
     "sha256": "580290F91A5BFDE14578B84571DDA421DDD73C0DAF731ABE9AF16D996F91AEB4",
@@ -118510,6 +119683,21 @@
     "expiresUtc": "2028-04-05T17:23:26Z"
   },
   {
+    "sha256": "5A97A09A2E69BBD5339537BD06465B6AF4A39C3900970353B23518B099334396",
+    "family": "Unknown Loader",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown Loader. First seen: 2026-12-25T15:12:22Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-25T15:12:22Z",
+    "lastSeen": "2026-12-25T15:12:22Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-25T15:12:22Z"
+  },
+  {
     "sha256": "5A9A08C3CBC74DDB7B9568257772195590CCDE7ECC8B09B2F64BD87913F9CEA4",
     "family": "RemcosRAT",
     "severity": "Critical",
@@ -118553,6 +119741,21 @@
     "lastSeen": "2026-12-10T04:36:16Z",
     "confidence": 0.8,
     "expiresUtc": "2028-06-10T04:36:16Z"
+  },
+  {
+    "sha256": "5AA090E7A0E0DA3356E5C136FD9BFB0065478C01D5E3115AED70832822186692",
+    "family": "Unknown malware",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown malware. First seen: 2026-12-25T15:12:25Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-25T15:12:25Z",
+    "lastSeen": "2026-12-25T15:12:25Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-25T15:12:25Z"
   },
   {
     "sha256": "5AA3DCD47498D0B9AF13E79EA64375A28A8A183C63786C2A877FE83B0875253E",
@@ -119228,6 +120431,21 @@
     "lastSeen": "2026-12-10T01:35:50Z",
     "confidence": 0.8,
     "expiresUtc": "2028-06-10T01:35:50Z"
+  },
+  {
+    "sha256": "5B01663AC8D2FD693EB7C966F9DE8FD2610FB68378A5A1B9467187FE8D50436F",
+    "family": "Unknown malware",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown malware. First seen: 2026-12-25T15:12:32Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-25T15:12:32Z",
+    "lastSeen": "2026-12-25T15:12:32Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-25T15:12:32Z"
   },
   {
     "sha256": "5B0248D1FC3FE113CC9CA001782016FD6663A42EEFE330D8E74980F45391A236",
@@ -120310,6 +121528,21 @@
     "lastSeen": "2026-10-14T15:28:59Z",
     "confidence": 0.95,
     "expiresUtc": "2028-04-14T15:28:59Z"
+  },
+  {
+    "sha256": "5C06393F49EB8F24A97F949A60EA7A32D699446C4DDB4D35A0BE9B4E47750CA2",
+    "family": "Unknown Stealer",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown Stealer. First seen: 2026-12-26T08:19:28Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T08:19:28Z",
+    "lastSeen": "2026-12-26T07:16:05Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T07:16:05Z"
   },
   {
     "sha256": "5C06AC30EA32C656A43161FD225B08FCA90401E5D87511823D7952D0E0867488",
@@ -123074,6 +124307,21 @@
     "expiresUtc": "2028-05-26T09:40:20Z"
   },
   {
+    "sha256": "5E6EB53717F8DE58AF2C4D03D4261784C7871F8AF3A485947691464E3F2E6D10",
+    "family": "CobaltStrike",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: CobaltStrike. First seen: 2026-12-25T16:06:17Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-25T16:06:17Z",
+    "lastSeen": "2026-12-25T16:34:01Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-25T16:34:01Z"
+  },
+  {
     "sha256": "5E6F9A7A55E32697687EBB2096BAF1E2DEDAD2181C43A70BB564E931B8C23C57",
     "family": "Unknown malware",
     "severity": "Critical",
@@ -125462,6 +126710,21 @@
     "expiresUtc": "2028-05-26T14:00:21Z"
   },
   {
+    "sha256": "6054C57BC66AF17FDBF95C7A3F48ADAECFEF219E6E057011F65E18EBD438FB00",
+    "family": "Unknown Loader",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown Loader. First seen: 2026-12-26T12:10:07Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T12:10:07Z",
+    "lastSeen": "2026-12-26T12:10:07Z",
+    "confidence": 0.8,
+    "expiresUtc": "2028-06-26T12:10:07Z"
+  },
+  {
     "sha256": "605A47958CEDABC6E47021493FADDECE3BC5F4107F522A7230C68F43885713CE",
     "family": "AgentTesla",
     "severity": "Critical",
@@ -126393,6 +127656,21 @@
     "expiresUtc": "2028-05-21T07:51:06Z"
   },
   {
+    "sha256": "611E77E87EACF8F8ED1479959C7B01D01CDD63F250C18E850AD8857914E29036",
+    "family": "Recent",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Recent. First seen: 2026-12-26T10:34:03Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T10:34:03Z",
+    "lastSeen": "2026-12-26T10:34:03Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T10:34:03Z"
+  },
+  {
     "sha256": "611EB31E5CE432D529927FE1EC7ECE6F39202C6951CE9A5AC14CB8C5A69506CF",
     "family": "RemcosRAT",
     "severity": "Critical",
@@ -126436,6 +127714,21 @@
     "lastSeen": "2026-12-15T00:41:32Z",
     "confidence": 0.95,
     "expiresUtc": "2028-06-15T00:41:32Z"
+  },
+  {
+    "sha256": "613973A590C1701CCCE8E657E6113AB18D5163FE4646E5517F17C2B310F1C10B",
+    "family": "njrat",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: njrat. First seen: 2026-12-26T00:02:08Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T00:02:08Z",
+    "lastSeen": "2026-12-26T00:02:08Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T00:02:08Z"
   },
   {
     "sha256": "613AC5B0C480367805038ED2F3EF050E7C1EF7834206B1AF6E8DB0F7545102C0",
@@ -126766,6 +128059,21 @@
     "lastSeen": "2026-11-17T08:01:36Z",
     "confidence": 0.95,
     "expiresUtc": "2028-05-18T08:01:36Z"
+  },
+  {
+    "sha256": "617AA6D5711E098697FD11FC2E1005370BFF03277DEEBDBAC8CBB6DF2E0D06CA",
+    "family": "Unknown malware",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown malware. First seen: 2026-12-26T08:20:45Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T08:20:45Z",
+    "lastSeen": "2026-12-26T08:20:45Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T08:20:45Z"
   },
   {
     "sha256": "617E47D126409219359C49E4F9CBABB7BD488055F954A4777030FF5C49541736",
@@ -128180,6 +129488,21 @@
     "expiresUtc": "2028-05-10T08:23:08Z"
   },
   {
+    "sha256": "62E06675534E373D101CCBB66718E13B0C71E8D4794D400E55B29A76006BD5D2",
+    "family": "Mirai",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Mirai. First seen: 2026-12-26T08:45:39Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T08:45:39Z",
+    "lastSeen": "2026-12-26T08:45:39Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T08:45:39Z"
+  },
+  {
     "sha256": "62E631C68BA9392DC91E19CDC4F5E00BC0E303764C9F5C27CE2BE6BF40BCC933",
     "family": "HijackLoader",
     "severity": "Critical",
@@ -128795,6 +130118,21 @@
     "expiresUtc": "2028-05-28T09:04:30Z"
   },
   {
+    "sha256": "6362F5A2775DBF6BB22E308D459CB51E170D61408FEF7FF3F3573BC8BF148578",
+    "family": "WannaCry",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: WannaCry. First seen: 2026-12-26T11:18:21Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T11:18:21Z",
+    "lastSeen": "2026-12-26T11:18:21Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T11:18:21Z"
+  },
+  {
     "sha256": "636999FFFFEB73A7C65184F668FCB375DBFE0A2BE0CFF25889A2E4B28ED46A04",
     "family": "Unknown RAT",
     "severity": "Critical",
@@ -129393,6 +130731,21 @@
     "lastSeen": "2026-11-09T07:43:33Z",
     "confidence": 0.95,
     "expiresUtc": "2028-05-10T07:43:33Z"
+  },
+  {
+    "sha256": "63D1B47C77C707800077A11CBF637836D60FD947FCB406E2582727E386173C2F",
+    "family": "Unknown Stealer",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown Stealer. First seen: 2026-12-26T08:19:32Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T08:19:32Z",
+    "lastSeen": "2026-12-26T08:19:32Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T08:19:32Z"
   },
   {
     "sha256": "63D5297AB9CCC40D45877940E18D5403E26914F1D71B59FB973F667D9095DF54",
@@ -132761,6 +134114,21 @@
     "expiresUtc": "2028-05-14T00:42:43Z"
   },
   {
+    "sha256": "66D450CAAF685624987F31E7F01ED71EE45B44E526A595FC27469B54E0855D2D",
+    "family": "Unknown malware",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown malware. First seen: 2026-12-26T08:21:39Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T08:21:39Z",
+    "lastSeen": "2026-12-26T08:21:39Z",
+    "confidence": 0.8,
+    "expiresUtc": "2028-06-26T08:21:39Z"
+  },
+  {
     "sha256": "66D47C750522E6C970DEFC5C78BD59FE5B21C18173C66525E9C011DAF0DB5201",
     "family": "Unknown malware",
     "severity": "Critical",
@@ -134532,6 +135900,21 @@
     "expiresUtc": "2027-08-05T22:27:48Z"
   },
   {
+    "sha256": "68FFE7624C17E8B10512176416B1C8E10A55480C8ADD0750D1095E5536244302",
+    "family": "Recent",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Recent. First seen: 2026-12-26T08:47:09Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T08:47:09Z",
+    "lastSeen": "2026-12-26T08:47:09Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T08:47:09Z"
+  },
+  {
     "sha256": "69084A9598B811F97CC66C0AEE2242083F458B386B975A2DC599F631B0E4F2F8",
     "family": "PureRAT",
     "severity": "Critical",
@@ -134847,6 +136230,21 @@
     "expiresUtc": "2027-12-08T09:38:42Z"
   },
   {
+    "sha256": "696E49FF35683E9470A9B626FF99F9C5343E4CF03603D5374ED0FEE992D0BA7C",
+    "family": "Unknown malware",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown malware. First seen: 2026-12-26T08:22:00Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T08:22:00Z",
+    "lastSeen": "2026-12-26T08:22:00Z",
+    "confidence": 0.8,
+    "expiresUtc": "2028-06-26T08:22:00Z"
+  },
+  {
     "sha256": "6972C001909ABE80B87917359573DA74533F6B3F8ABA758D6F2607AFC576454C",
     "family": "Unknown malware",
     "severity": "Critical",
@@ -135026,6 +136424,21 @@
     "lastSeen": "2026-12-11T14:21:01Z",
     "confidence": 1.0,
     "expiresUtc": "2028-06-11T14:21:01Z"
+  },
+  {
+    "sha256": "69A14D6246DC98DB42274D43EB90CE2CFF5149844A1A41F423E29858AB32841D",
+    "family": "Unknown malware",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown malware. First seen: 2026-12-25T23:27:40Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-25T23:27:40Z",
+    "lastSeen": "2026-12-25T23:27:40Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-25T23:27:40Z"
   },
   {
     "sha256": "69A2A618B9BFED2DAF3707804947CFCBBFC8F28E97C74B46F275DF664F186E52",
@@ -137024,6 +138437,21 @@
     "expiresUtc": "2027-08-13T08:26:11Z"
   },
   {
+    "sha256": "6BB5CA9201200DC91936DB4EADECA3EEC3C28EC2D21A64F345B5D41C445C1CCD",
+    "family": "Mirai",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Mirai. First seen: 2026-12-26T08:45:33Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T08:45:33Z",
+    "lastSeen": "2026-12-26T08:45:33Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T08:45:33Z"
+  },
+  {
     "sha256": "6BB682E11569F217274226CFE7112C52CA3987547139DA4709E1D5BA2C97F042",
     "family": "Amadey",
     "severity": "Critical",
@@ -137144,6 +138572,21 @@
     "expiresUtc": "2027-02-22T12:19:24Z"
   },
   {
+    "sha256": "6BCDC3D1ADDE9F851CAC2BC5985AC5755FC84961BDA8E6DBCD96206A89BD6BE7",
+    "family": "Mirai",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Mirai. First seen: 2026-12-26T09:46:34Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T09:46:34Z",
+    "lastSeen": "2026-12-26T09:46:34Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T09:46:34Z"
+  },
+  {
     "sha256": "6BCE54C02BA6B09829D0A75D49D582965AA7E21ABD47AEC849990456387F94CD",
     "family": "AMOS",
     "severity": "Critical",
@@ -137187,6 +138630,21 @@
     "lastSeen": "2026-03-18T06:25:09Z",
     "confidence": 0.95,
     "expiresUtc": "2027-09-17T06:25:09Z"
+  },
+  {
+    "sha256": "6BDE65CCE125911830CEE95A50E41CB7A2647E0CAA0839E71D1DF367E335CF4C",
+    "family": "Recent",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Recent. First seen: 2026-12-26T08:49:16Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T08:49:16Z",
+    "lastSeen": "2026-12-26T08:49:16Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T08:49:16Z"
   },
   {
     "sha256": "6BDEDC6B187B1D5C8DC4666F880F22189323ED9C976418FDB4FBB670CE2F8C10",
@@ -137895,21 +139353,6 @@
     "expiresUtc": "2028-06-13T14:35:43Z"
   },
   {
-    "sha256": "6C7DD4256AD4F7F547CA44570EBA2DCA440FE9CAB13939B7C11E845513072CBE",
-    "family": "Amadey",
-    "severity": "Critical",
-    "class": "virus",
-    "evidence": "MalwareBazaar IOC: Amadey. First seen: 2025-06-25T13:44:42Z.",
-    "source": "MalwareBazaar",
-    "sources": [
-      "MalwareBazaar"
-    ],
-    "firstSeen": "2025-06-25T13:44:42Z",
-    "lastSeen": "2025-06-25T14:36:02Z",
-    "confidence": 0.95,
-    "expiresUtc": "2026-12-25T14:36:02Z"
-  },
-  {
     "sha256": "6C8812334A2E7017D2140F47B1C3C942E6F28E602F35211A0E37D739DAE0A499",
     "family": "Unknown malware",
     "severity": "Critical",
@@ -138346,6 +139789,21 @@
     "expiresUtc": "2028-06-12T19:36:31Z"
   },
   {
+    "sha256": "6CE7B7803F954C2299230B4D911B31A0BDDD3D433ADCBE6B130D5293C69B4BF1",
+    "family": "Unknown malware",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown malware. First seen: 2026-12-26T08:20:40Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T08:20:40Z",
+    "lastSeen": "2026-12-26T08:20:40Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T08:20:40Z"
+  },
+  {
     "sha256": "6CEBBDCFF09781CDBD4E5FC7CD25A79CD6B7F66DB5A332C1B154D751525A8147",
     "family": "Sliver",
     "severity": "Critical",
@@ -138434,6 +139892,21 @@
     "lastSeen": "2025-07-14T13:29:45Z",
     "confidence": 0.95,
     "expiresUtc": "2027-01-13T13:29:45Z"
+  },
+  {
+    "sha256": "6CF79BB66034B7D3F6173AB0553F6097261E665EEEA11968353BE2455204399A",
+    "family": "Mirai",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Mirai. First seen: 2026-12-26T11:52:58Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T11:52:58Z",
+    "lastSeen": "2026-12-26T11:52:58Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T11:52:58Z"
   },
   {
     "sha256": "6CF8488CEA5441BBEA97788860864FD4E25DD4826ED18564C2EA66207FE20CF1",
@@ -139350,6 +140823,21 @@
     "lastSeen": "2026-11-20T11:18:52Z",
     "confidence": 0.95,
     "expiresUtc": "2028-05-21T11:18:52Z"
+  },
+  {
+    "sha256": "6E03C188B5C8A95DF62D252446DE47458C6C41E9A061712D3DF4D4EC51B0FC40",
+    "family": "Unknown malware",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown malware. First seen: 2026-12-25T15:12:28Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-25T15:12:28Z",
+    "lastSeen": "2026-12-25T15:12:28Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-25T15:12:28Z"
   },
   {
     "sha256": "6E085DC4297FC566C8749293F56DD6D81B764BDA9F42CE1FC07AF22BA8309444",
@@ -140462,6 +141950,22 @@
     "expiresUtc": "2028-04-07T18:02:15Z"
   },
   {
+    "sha256": "6F0BE355AF7AAA230A2CB73CE111B48AEBC3692F7A92D98E535B0A698FA268DC",
+    "family": "Unknown malware",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown malware. First seen: 2026-12-26T09:03:42Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "MalwareBazaar",
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T09:03:39Z",
+    "lastSeen": "2026-12-26T09:03:42Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T09:03:42Z"
+  },
+  {
     "sha256": "6F0C0284719B3D4EB15F796F04D806171118FA5C4B42E5CB38433C68D6F919EC",
     "family": "CobaltStrike",
     "severity": "Critical",
@@ -141166,6 +142670,21 @@
     "lastSeen": "2026-11-05T13:17:46Z",
     "confidence": 0.95,
     "expiresUtc": "2028-05-06T13:17:46Z"
+  },
+  {
+    "sha256": "6FADA92B2D3984C8A15DB95D4C1661921DBE3FBEF243214F0858467F8139C59E",
+    "family": "Unknown Stealer",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown Stealer. First seen: 2026-12-26T08:19:39Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T08:19:39Z",
+    "lastSeen": "2026-12-26T08:19:39Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T08:19:39Z"
   },
   {
     "sha256": "6FB6618550F64D6A914AB92EC91C520A8565C79826B1B67EFD085A61F291AA67",
@@ -142190,6 +143709,21 @@
     "expiresUtc": "2027-12-25T10:51:07Z"
   },
   {
+    "sha256": "70C811BDC998122F147339EF314602652B37CC833CFE8E1B4DFD9C3DCE9DAAF0",
+    "family": "Unknown malware",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown malware. First seen: 2026-12-26T04:51:23Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T04:51:23Z",
+    "lastSeen": "2026-12-26T04:51:23Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T04:51:23Z"
+  },
+  {
     "sha256": "70D413EB688A362B4E2FF4BF5D39DAD4EDD3C4673ACA0E40342E1BD283467DF0",
     "family": "Mirai",
     "severity": "Critical",
@@ -142443,6 +143977,21 @@
     "lastSeen": "2026-11-02T18:47:35Z",
     "confidence": 0.95,
     "expiresUtc": "2028-05-03T18:47:35Z"
+  },
+  {
+    "sha256": "71094373A3F5993663530AD27AE87463410DB97032FB950FA6CD6626854905F5",
+    "family": "Unknown Stealer",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown Stealer. First seen: 2026-12-26T08:19:38Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T08:19:38Z",
+    "lastSeen": "2026-12-26T08:19:38Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T08:19:38Z"
   },
   {
     "sha256": "7109C74B24A883DBD37CF5D23A11642ED056D876E5120102AB860DA498550E33",
@@ -145807,6 +147356,21 @@
     "lastSeen": "2026-12-14T01:34:28Z",
     "confidence": 1.0,
     "expiresUtc": "2028-06-14T01:34:28Z"
+  },
+  {
+    "sha256": "747978D22B343DC999D3ECECD6D0183C8B52CBF27D8CC6BCCA772DA58AF0CC48",
+    "family": "Unknown Stealer",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown Stealer. First seen: 2026-12-26T08:21:24Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T08:21:24Z",
+    "lastSeen": "2026-12-26T08:21:24Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T08:21:24Z"
   },
   {
     "sha256": "747A75B97ABDC01D9C33D218451BF24D5664D343115344ABEAB35354E5C38BF1",
@@ -151649,6 +153213,21 @@
     "expiresUtc": "2028-06-13T14:35:55Z"
   },
   {
+    "sha256": "7A26DCF97785AB22A52C1048443C382FBC8E69A6BD976A74F933CC377D3E4AFB",
+    "family": "Unknown malware",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown malware. First seen: 2026-12-25T15:12:27Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-25T15:12:27Z",
+    "lastSeen": "2026-12-25T15:12:27Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-25T15:12:27Z"
+  },
+  {
     "sha256": "7A2B8B6BDC0B266567580EB9BFC0546067B1B774C6002B1BB455EC95DC979FB6",
     "family": "RemcosRAT",
     "severity": "Critical",
@@ -155975,6 +157554,21 @@
     "expiresUtc": "2028-03-11T04:48:25Z"
   },
   {
+    "sha256": "7E6C3C7F0C76157AD0D442ED5EAF9CE3A010AC2A664D15F7C6092434E0D844A1",
+    "family": "Recent",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Recent. First seen: 2026-12-26T08:49:24Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T08:49:24Z",
+    "lastSeen": "2026-12-26T08:49:24Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T08:49:24Z"
+  },
+  {
     "sha256": "7E6D29E2F32CDAA8BB9244F9414F1324A3B3D0D97105A807B90229E84C8D14FD",
     "family": "Unknown malware",
     "severity": "Critical",
@@ -156423,6 +158017,21 @@
     "lastSeen": "2026-11-04T09:27:12Z",
     "confidence": 0.95,
     "expiresUtc": "2028-05-05T09:27:12Z"
+  },
+  {
+    "sha256": "7EBFDAB6F6FD0F91DECE257A91724E91BA1AC8FC36DE573B97DD3B0C3ACDBA8B",
+    "family": "Mirai",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Mirai. First seen: 2026-12-26T08:45:21Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T08:45:21Z",
+    "lastSeen": "2026-12-26T09:39:53Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T09:39:53Z"
   },
   {
     "sha256": "7EC3EFBB778BF3151BCC92213AEF6F7B789569978EAF7BEDA4B79E47F26DC7AC",
@@ -158857,6 +160466,21 @@
     "expiresUtc": "2027-08-06T15:03:08Z"
   },
   {
+    "sha256": "80F0DFEFD61EB3EC3A6436569CEEFC79DEC3A29DFFDA700DA4B2FFBEA12AC3B8",
+    "family": "Mirai",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Mirai. First seen: 2026-12-26T12:10:04Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T12:10:04Z",
+    "lastSeen": "2026-12-26T12:10:04Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T12:10:04Z"
+  },
+  {
     "sha256": "80FB44373E36678A8296E3C418D0D61CEE3B9D9E44FC63DAE3EFB35E6949225E",
     "family": "Unknown Loader",
     "severity": "Critical",
@@ -158870,6 +160494,21 @@
     "lastSeen": "2026-12-16T06:08:52Z",
     "confidence": 0.8,
     "expiresUtc": "2028-06-16T06:08:52Z"
+  },
+  {
+    "sha256": "80FBB74C1E8392C7884B28B5934A847E61AC6E979BFC92B973D0A468046E49BE",
+    "family": "CatStorm",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: CatStorm. First seen: 2026-12-26T08:49:14Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T08:49:14Z",
+    "lastSeen": "2026-12-26T08:49:14Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T08:49:14Z"
   },
   {
     "sha256": "80FD9351979F69EBAF6F0433B676F6C25BACCBF375B42D5A590FD14624E058C6",
@@ -159682,6 +161321,21 @@
     "expiresUtc": "2028-06-13T21:35:57Z"
   },
   {
+    "sha256": "81A404188733BE764EEB83DCBE7BEBE4F4901B45E30ECCDD6019F208E21F9089",
+    "family": "Recent",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Recent. First seen: 2026-12-26T08:42:25Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T08:42:25Z",
+    "lastSeen": "2026-12-26T09:39:55Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T09:39:55Z"
+  },
+  {
     "sha256": "81A490067CA061D838BA79AD02B4397ACBDF1E90A85A371F66AB3CDA13B844A3",
     "family": "XWorm",
     "severity": "Critical",
@@ -160070,6 +161724,21 @@
     "lastSeen": "2026-09-06T20:06:08Z",
     "confidence": 0.95,
     "expiresUtc": "2028-03-07T20:06:08Z"
+  },
+  {
+    "sha256": "82120F9B4A8E21ECAAD0FCDA7413E55CC6CCF89D2A4C2FD1B76880BF9E4717BC",
+    "family": "Mirai",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Mirai. First seen: 2026-12-26T08:47:12Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T08:47:12Z",
+    "lastSeen": "2026-12-26T08:47:12Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T08:47:12Z"
   },
   {
     "sha256": "8215D72B035712813355054C59DD3C4A05C981899AC47A2614790FE0D8340D6D",
@@ -161424,6 +163093,21 @@
     "expiresUtc": "2027-09-01T06:41:37Z"
   },
   {
+    "sha256": "8343FFE231C5D74865C5EDF58EA83C6A24866A1DA2791E4BCA7AA02E37C1FFB3",
+    "family": "Mirai",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Mirai. First seen: 2026-12-26T08:42:31Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T08:42:31Z",
+    "lastSeen": "2026-12-26T08:42:31Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T08:42:31Z"
+  },
+  {
     "sha256": "83492F9E63C4100D097668C3024ECB78B39D710FDAB8BB04DAAF864561A859F8",
     "family": "AsyncRAT",
     "severity": "Critical",
@@ -161978,6 +163662,21 @@
     "lastSeen": "2026-12-14T00:35:48Z",
     "confidence": 0.8,
     "expiresUtc": "2028-06-14T00:35:48Z"
+  },
+  {
+    "sha256": "83D852A971D9D3C5A3A46FF1B2010485F45EECEBE845AFC46578BF9A382754C7",
+    "family": "Mirai",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Mirai. First seen: 2026-12-26T10:26:27Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T10:26:27Z",
+    "lastSeen": "2026-12-26T10:26:27Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T10:26:27Z"
   },
   {
     "sha256": "83DB39D3DCB2B20724085D4E8C49B8B5E74C2DDA134FDCE39CFD0F3344FC4CFE",
@@ -163873,6 +165572,21 @@
     "expiresUtc": "2028-06-15T00:41:52Z"
   },
   {
+    "sha256": "858C91D47C6D282E5A329FDC7ACA35A81A2EFC30717669BBA050EA9D0F465D93",
+    "family": "Unknown malware",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown malware. First seen: 2026-12-26T08:21:28Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T08:21:28Z",
+    "lastSeen": "2026-12-26T08:21:28Z",
+    "confidence": 0.8,
+    "expiresUtc": "2028-06-26T08:21:28Z"
+  },
+  {
     "sha256": "858D00E84208B4C203055920052F211431DE89EB0D3A827252D8F52015029333",
     "family": "Venus Stealer",
     "severity": "Critical",
@@ -164021,6 +165735,21 @@
     "lastSeen": "2026-12-11T00:32:00Z",
     "confidence": 0.95,
     "expiresUtc": "2028-06-11T00:32:00Z"
+  },
+  {
+    "sha256": "85B2089A8E809A4322C63FC252F10FFC805087FC67284EC24D1BD935C3020CE3",
+    "family": "Mirai",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Mirai. First seen: 2026-12-26T08:47:07Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T08:47:07Z",
+    "lastSeen": "2026-12-26T08:47:07Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T08:47:07Z"
   },
   {
     "sha256": "85B64B3760C9EC731DF4A8149C17F3D744D9F012F2D9C1878D43F69546F3E846",
@@ -164879,6 +166608,21 @@
     "expiresUtc": "2028-05-11T10:30:40Z"
   },
   {
+    "sha256": "867352461DDB520AF2D243A4636E501D0A60697C4FB446C2AB719D53D1D460D1",
+    "family": "Mirai",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Mirai. First seen: 2026-12-26T08:41:57Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T08:41:57Z",
+    "lastSeen": "2026-12-26T08:41:57Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T08:41:57Z"
+  },
+  {
     "sha256": "8673859349E9A199CE93B1F16F176B6764565D5B617061AE6432CD70BB5889DE",
     "family": "Formbook",
     "severity": "Critical",
@@ -165327,6 +167071,21 @@
     "lastSeen": "2026-10-10T17:40:01Z",
     "confidence": 0.95,
     "expiresUtc": "2028-04-10T17:40:01Z"
+  },
+  {
+    "sha256": "871240CA2347731429922E5F3291468802C711671870A2C5F64961A0809A8C0C",
+    "family": "Recent",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Recent. First seen: 2026-12-26T08:41:48Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T08:41:48Z",
+    "lastSeen": "2026-12-26T08:41:48Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T08:41:48Z"
   },
   {
     "sha256": "87130E2F3D6F0C6F22A2A52D188FDADFE3A1D8DDFF589238EB614A892A932371",
@@ -165793,6 +167552,21 @@
     "lastSeen": "2026-12-12T13:35:49Z",
     "confidence": 0.8,
     "expiresUtc": "2028-06-12T13:35:49Z"
+  },
+  {
+    "sha256": "8786115DD46F18C46688370D2CB5C8A8C5522E68A039D0369E52BDDF406C7E9B",
+    "family": "njrat",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: njrat. First seen: 2026-12-26T02:45:10Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T02:45:10Z",
+    "lastSeen": "2026-12-26T02:45:10Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T02:45:10Z"
   },
   {
     "sha256": "878A5EB3F58728134782997D833C9AD8C99068B3949DBEE31A7A5971D0070447",
@@ -166468,6 +168242,21 @@
     "lastSeen": "2026-07-07T11:18:49Z",
     "confidence": 0.95,
     "expiresUtc": "2028-01-06T11:18:49Z"
+  },
+  {
+    "sha256": "882F96D2751F336A9088C877D6C3BE0F7B5F0126B806EF9EA9E770FE76E3CDC5",
+    "family": "Mirai",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Mirai. First seen: 2026-12-26T11:52:04Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T11:52:04Z",
+    "lastSeen": "2026-12-26T11:52:04Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T11:52:04Z"
   },
   {
     "sha256": "88313D63BA997C3CC9279CB5B1F8450517D08A06C8A074C42E733A8468B42C31",
@@ -167998,6 +169787,21 @@
     "lastSeen": "2026-12-21T07:16:18Z",
     "confidence": 1.0,
     "expiresUtc": "2028-06-21T07:16:18Z"
+  },
+  {
+    "sha256": "89CBE224A9B94DB0556E8B200ED7229477910D306524ADF8073FBFD84B8D93EC",
+    "family": "Mirai",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Mirai. First seen: 2026-12-26T10:00:15Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T10:00:15Z",
+    "lastSeen": "2026-12-26T10:00:15Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T10:00:15Z"
   },
   {
     "sha256": "89D0F591A743900B2B3922B63D223DE7347F909C3EBFA4DEB47B9AC5B073070C",
@@ -170661,6 +172465,21 @@
     "expiresUtc": "2028-06-01T15:50:07Z"
   },
   {
+    "sha256": "8C7FE98C93FB852CDC041F4EF0E127B41315CFEC7B7D6EBD28CD92E2FD624510",
+    "family": "Unknown malware",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown malware. First seen: 2026-12-25T15:12:31Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-25T15:12:31Z",
+    "lastSeen": "2026-12-25T15:12:31Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-25T15:12:31Z"
+  },
+  {
     "sha256": "8C800030A784B8FF60DD483CFB6C79B712A2706FA7B8753227DBE3D60674C423",
     "family": "AgentTesla",
     "severity": "Critical",
@@ -170991,6 +172810,21 @@
     "expiresUtc": "2028-06-11T03:03:30Z"
   },
   {
+    "sha256": "8CDCA7622E28FA4E6FC9E18BBF798829BC9DCD8D0400C5A03735A375B41CC252",
+    "family": "Unknown malware",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown malware. First seen: 2026-12-25T16:50:43Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-25T16:50:43Z",
+    "lastSeen": "2026-12-25T16:50:43Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-25T16:50:43Z"
+  },
+  {
     "sha256": "8CDEFB0A7060F58A3D6BFBEA9DD94F578D41BE0D9E2E42E31FA65CC5D1D5E55B",
     "family": "Formbook",
     "severity": "Critical",
@@ -171148,12 +172982,13 @@
     "evidence": "ThreatFox IOC: Unknown RAT. First seen: 2026-12-25T09:35:54Z.",
     "source": "ThreatFox",
     "sources": [
+      "MalwareBazaar",
       "ThreatFox"
     ],
     "firstSeen": "2026-12-24T10:07:36Z",
-    "lastSeen": "2026-12-25T09:35:54Z",
+    "lastSeen": "2026-12-26T00:01:42Z",
     "confidence": 0.95,
-    "expiresUtc": "2028-06-25T09:35:54Z"
+    "expiresUtc": "2028-06-26T00:01:42Z"
   },
   {
     "sha256": "8CF996E6136BDFBD9517972749EA9BEE0F4ED210F48EA90780CC3B16B17611B1",
@@ -172476,6 +174311,21 @@
     "expiresUtc": "2028-06-20T14:37:50Z"
   },
   {
+    "sha256": "8E47CF724DE8320DC7FCB609091832CBE1A3867D1CC78F3C42051EAE6345CA6A",
+    "family": "Unknown malware",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown malware. First seen: 2026-12-26T08:20:44Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T08:20:44Z",
+    "lastSeen": "2026-12-26T08:20:44Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T08:20:44Z"
+  },
+  {
     "sha256": "8E4BA61A8067D7079CFDD9A711406BE73B662DF3D76B50B2A10861976A8BD83E",
     "family": "Amadey",
     "severity": "Critical",
@@ -172849,6 +174699,21 @@
     "lastSeen": "2026-10-05T09:01:59Z",
     "confidence": 0.95,
     "expiresUtc": "2028-04-05T09:01:59Z"
+  },
+  {
+    "sha256": "8EADB0B819B24192565A64DABE854BAD7A9007DDC2A6AE2576550C30A4EE85DE",
+    "family": "Recent",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Recent. First seen: 2026-12-26T10:42:48Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T10:42:48Z",
+    "lastSeen": "2026-12-26T10:42:48Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T10:42:48Z"
   },
   {
     "sha256": "8EAE625C47B072F1F34AFB5033D51A3D17820322F8BAE6CBD5FBD83BA2D8C95D",
@@ -173617,6 +175482,21 @@
     "expiresUtc": "2028-06-02T12:30:22Z"
   },
   {
+    "sha256": "8F82CA63D7CD53704D5A344957DDB50977FD4FC27577F6C1810B9F9B00670EBE",
+    "family": "AMOS",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: AMOS. First seen: 2026-12-26T09:37:22Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T09:37:22Z",
+    "lastSeen": "2026-12-26T09:37:22Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T09:37:22Z"
+  },
+  {
     "sha256": "8F88A31D389B61548519017E9368119657BEAFBBC357DCC090D9A8BC8F95BC32",
     "family": "GuLoader",
     "severity": "Critical",
@@ -173945,6 +175825,21 @@
     "lastSeen": "2026-02-05T15:21:10Z",
     "confidence": 0.95,
     "expiresUtc": "2027-08-07T15:21:10Z"
+  },
+  {
+    "sha256": "8FB5E634790A69C97E53B924A103956D2AC56FC01586786B6FE6A7112F375E59",
+    "family": "Mirai",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Mirai. First seen: 2026-12-26T08:41:52Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T08:41:52Z",
+    "lastSeen": "2026-12-26T08:41:52Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T08:41:52Z"
   },
   {
     "sha256": "8FB6AC22027C091ACA002DE1C40DCDD60CCE76B2FB2D5BE1D09A19F0028E42E7",
@@ -177564,6 +179459,21 @@
     "expiresUtc": "2028-05-17T11:03:12Z"
   },
   {
+    "sha256": "9373B3DE16C463B325B50E284AD3D8D98172661A48F823C69B9C0B479773EBCD",
+    "family": "Recent",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Recent. First seen: 2026-12-26T10:11:27Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T10:11:27Z",
+    "lastSeen": "2026-12-26T10:11:27Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T10:11:27Z"
+  },
+  {
     "sha256": "937889CA1FD1B486AF67B6C362B8DA2F777090103FD61DF216016E85AF7B3B4B",
     "family": "Unknown malware",
     "severity": "Critical",
@@ -178558,6 +180468,21 @@
     "expiresUtc": "2028-06-17T15:39:39Z"
   },
   {
+    "sha256": "94839F313815A3DF2EBD749A82E638629F04F27A08729245A465FA1A2A5497D1",
+    "family": "XMRIG",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: XMRIG. First seen: 2026-12-25T15:12:33Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-25T15:12:33Z",
+    "lastSeen": "2026-12-25T15:12:33Z",
+    "confidence": 0.8,
+    "expiresUtc": "2028-06-25T15:12:33Z"
+  },
+  {
     "sha256": "948435372615E8FCD975EB30E921851BE5396AE6238986EA782B0AE1743FFB44",
     "family": "Vidar",
     "severity": "Critical",
@@ -179007,6 +180932,21 @@
     "lastSeen": "2026-10-21T11:57:17Z",
     "confidence": 0.95,
     "expiresUtc": "2028-04-21T11:57:17Z"
+  },
+  {
+    "sha256": "94E7481C6AB23C240F52DB1FDBDB1470BD550D64EA873F6E2C2491376E3C70E4",
+    "family": "Unknown malware",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown malware. First seen: 2026-12-25T13:58:23Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-25T13:58:23Z",
+    "lastSeen": "2026-12-25T13:58:23Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-25T13:58:23Z"
   },
   {
     "sha256": "94E7D03DA31F3C1AF5B7934E73122E3BAB783C51E0B981D091294482D744BA8C",
@@ -185688,6 +187628,21 @@
     "expiresUtc": "2028-06-17T12:26:33Z"
   },
   {
+    "sha256": "9ADD237F4FC4BFEAF1E12B9C7EAFD88A5DAD9322B00A75BFFB76A68520BC3FD8",
+    "family": "Unknown malware",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown malware. First seen: 2026-12-25T15:12:31Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-25T15:12:31Z",
+    "lastSeen": "2026-12-25T15:12:31Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-25T15:12:31Z"
+  },
+  {
     "sha256": "9AE198A503452D7991B4727248F92C4F5339EE221274FEBF0DE83EEBA9B5DD8B",
     "family": "Unknown malware",
     "severity": "Critical",
@@ -186332,6 +188287,21 @@
     "lastSeen": "2025-12-02T10:24:36Z",
     "confidence": 0.95,
     "expiresUtc": "2027-06-03T10:24:36Z"
+  },
+  {
+    "sha256": "9B814B2C50F8F3594D5105A7FE1E79C05479FC03DDD874A841EA24F00B3D6288",
+    "family": "Recent",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Recent. First seen: 2026-12-26T10:10:40Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T10:10:40Z",
+    "lastSeen": "2026-12-26T10:10:40Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T10:10:40Z"
   },
   {
     "sha256": "9B8640356DDD7F8E09339B3551841DD263E716377A7EFC0413F6CBA501423821",
@@ -188269,6 +190239,21 @@
     "expiresUtc": "2028-06-17T15:39:42Z"
   },
   {
+    "sha256": "9D7C2CAE3FFDD9C05508106A310E07A880099C617AA8BD37D98BB00FAB9A81BE",
+    "family": "Recent",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Recent. First seen: 2026-12-26T08:45:36Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T08:45:36Z",
+    "lastSeen": "2026-12-26T08:45:36Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T08:45:36Z"
+  },
+  {
     "sha256": "9D7F572D688BB7A41675AB622BB1D50AA8B0E42CC1B7940365921DF12C132180",
     "family": "Unknown malware",
     "severity": "Critical",
@@ -188419,6 +190404,21 @@
     "expiresUtc": "2027-10-17T17:26:43Z"
   },
   {
+    "sha256": "9DA715217549951B28918014D11E0A00791E9783C6C59E7D55DF5E1EAE593BFE",
+    "family": "Recent",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Recent. First seen: 2026-12-26T08:41:38Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T08:41:38Z",
+    "lastSeen": "2026-12-26T08:41:38Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T08:41:38Z"
+  },
+  {
     "sha256": "9DA76DE9F8FA8C961743F2A08F21EE79FAD3176525753BFE733CE79E411E06D3",
     "family": "XWorm",
     "severity": "Critical",
@@ -188483,16 +190483,16 @@
     "family": "Mirai",
     "severity": "Critical",
     "class": "virus",
-    "evidence": "ThreatFox IOC: Mirai. First seen: 2026-12-25T12:07:52Z.",
+    "evidence": "ThreatFox IOC: Mirai. First seen: 2026-12-25T15:12:46Z.",
     "source": "ThreatFox",
     "sources": [
       "MalwareBazaar",
       "ThreatFox"
     ],
     "firstSeen": "2026-12-25T11:40:39Z",
-    "lastSeen": "2026-12-25T12:07:52Z",
+    "lastSeen": "2026-12-25T15:12:46Z",
     "confidence": 0.95,
-    "expiresUtc": "2028-06-25T12:07:52Z"
+    "expiresUtc": "2028-06-25T15:12:46Z"
   },
   {
     "sha256": "9DB836FD89973730545A9B93B13223F73E2DD8510270F71B2646F9BC4F6E172B",
@@ -188553,6 +190553,21 @@
     "lastSeen": "2026-05-19T18:47:27Z",
     "confidence": 0.95,
     "expiresUtc": "2027-11-18T18:47:27Z"
+  },
+  {
+    "sha256": "9DC4C95CDFC13B8D3E7E1BC3A2685F4EDB4EB8E49760EF1D60B09D768A169F70",
+    "family": "Unknown malware",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown malware. First seen: 2026-12-25T16:50:45Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-25T16:50:45Z",
+    "lastSeen": "2026-12-25T16:50:45Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-25T16:50:45Z"
   },
   {
     "sha256": "9DC57E253A48BE197C9D9E6DF5127BDF6DC126D2C79ABFC5AA14CA4A1F62574C",
@@ -188868,6 +190883,21 @@
     "lastSeen": "2026-05-30T18:45:37Z",
     "confidence": 0.95,
     "expiresUtc": "2027-11-29T18:45:37Z"
+  },
+  {
+    "sha256": "9E19AC488C7F8732C052CC7B2577C3ADA5F46B37823ABBB00D9B9021A171B184",
+    "family": "Recent",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Recent. First seen: 2026-12-26T12:13:03Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T12:13:03Z",
+    "lastSeen": "2026-12-26T12:13:03Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T12:13:03Z"
   },
   {
     "sha256": "9E1AC023ECC1341354D5CCFCCEBA31901D71A389198FCF32E18598459F5E328A",
@@ -189258,6 +191288,21 @@
     "lastSeen": "2026-11-13T12:46:58Z",
     "confidence": 0.95,
     "expiresUtc": "2028-05-14T12:46:58Z"
+  },
+  {
+    "sha256": "9E830D2C99DB4FB5B6FAF35D559334AF59D7CD90D3B5902A13201EAA4E7D19FD",
+    "family": "Mirai",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Mirai. First seen: 2026-12-26T09:46:29Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T09:46:29Z",
+    "lastSeen": "2026-12-26T09:46:29Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T09:46:29Z"
   },
   {
     "sha256": "9E8FB704A3C06DC1E0CD83334D34FA62E59960983A8A68FDFA98E41EBD2AA0AE",
@@ -192354,6 +194399,21 @@
     "expiresUtc": "2028-05-27T07:03:24Z"
   },
   {
+    "sha256": "A163C55142F031B73799282BBDF83A1777AF99F53AE594EFD5D5FB171867C865",
+    "family": "Mirai",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Mirai. First seen: 2026-12-26T10:50:04Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T10:50:04Z",
+    "lastSeen": "2026-12-26T10:50:04Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T10:50:04Z"
+  },
+  {
     "sha256": "A168BCE75D376A04F93143B9D0B93A52CD7E2BDC83603F8BA7D5F8A61F1F1C63",
     "family": "CobaltStrike",
     "severity": "Critical",
@@ -193164,6 +195224,21 @@
     "lastSeen": "2026-10-16T05:58:42Z",
     "confidence": 0.95,
     "expiresUtc": "2028-04-16T05:58:42Z"
+  },
+  {
+    "sha256": "A23540E128A10D4AD69BA1D61DE589C6E780C841308518ED1A6728BD2561E88E",
+    "family": "Unknown Stealer",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown Stealer. First seen: 2026-12-26T08:19:27Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T08:19:27Z",
+    "lastSeen": "2026-12-26T07:16:05Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T07:16:05Z"
   },
   {
     "sha256": "A2397F806D6DCB70772F436AFD0A18C8CC83825DE44541F99ED53F37563C12CE",
@@ -194217,6 +196292,21 @@
     "expiresUtc": "2027-06-11T10:51:04Z"
   },
   {
+    "sha256": "A31D38180775881B7459780E6C70C475943C2B39A8016738F623DFCDEB52A171",
+    "family": "Prometei",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Prometei. First seen: 2026-12-26T08:51:09Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T08:51:09Z",
+    "lastSeen": "2026-12-26T08:51:09Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T08:51:09Z"
+  },
+  {
     "sha256": "A328A6AD3F17E7A74ABA6A84D28C5B4BF46A732136F57A821CA646287B258E28",
     "family": "Formbook",
     "severity": "Critical",
@@ -194380,6 +196470,21 @@
     "lastSeen": "2026-12-18T11:08:18Z",
     "confidence": 0.95,
     "expiresUtc": "2028-06-18T11:08:18Z"
+  },
+  {
+    "sha256": "A3551A6CFE70087BF1B95BEA4BBF746DBF357BD69C990ABF71A1426415C694AA",
+    "family": "Recent",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Recent. First seen: 2026-12-26T11:30:10Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T11:30:10Z",
+    "lastSeen": "2026-12-26T11:30:10Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T11:30:10Z"
   },
   {
     "sha256": "A355E4FF25CFAED95A3F9AB25477BC7C0B33E596255D59C385819D5EE8C7E1B7",
@@ -194680,6 +196785,21 @@
     "lastSeen": "2026-12-13T18:37:48Z",
     "confidence": 0.8,
     "expiresUtc": "2028-06-13T18:37:48Z"
+  },
+  {
+    "sha256": "A39E19523E8A350C08B22BF98B0F4AB0F6B86213793B5A3D11AE690AFD3CE122",
+    "family": "Mirai",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Mirai. First seen: 2026-12-26T12:10:07Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T12:10:07Z",
+    "lastSeen": "2026-12-26T12:10:07Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T12:10:07Z"
   },
   {
     "sha256": "A39EAD617B1C8967434AE3AAA07018508A1D741BA5331A819DD7DD0B029183D2",
@@ -196587,6 +198707,21 @@
     "expiresUtc": "2028-06-09T11:35:41Z"
   },
   {
+    "sha256": "A5E1368973C38D631AD8D5A27FBE29C4ED2958BC7E84536E0562066B051C785A",
+    "family": "Mirai",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Mirai. First seen: 2026-12-26T08:51:05Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T08:51:05Z",
+    "lastSeen": "2026-12-26T08:51:05Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T08:51:05Z"
+  },
+  {
     "sha256": "A5E23C9DB7057E3E4CD330A0ADBDEBFC3071B20F4765FB5F2879720DAD576743",
     "family": "XWorm",
     "severity": "Critical",
@@ -196690,6 +198825,21 @@
     "lastSeen": "2026-12-20T08:06:15Z",
     "confidence": 0.95,
     "expiresUtc": "2028-06-20T08:06:15Z"
+  },
+  {
+    "sha256": "A5F07E05B4C2B6A4E7C39ACD4462251A92D6291C2E4EC623377F1A6C2C7D8B71",
+    "family": "Mirai",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Mirai. First seen: 2026-12-26T09:46:40Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T09:46:40Z",
+    "lastSeen": "2026-12-26T09:46:40Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T09:46:40Z"
   },
   {
     "sha256": "A5F097F9701D8E7E4D9C88631C119EA4AED931E4344288C8DE4F4DB2564DEBC9",
@@ -198973,6 +201123,21 @@
     "expiresUtc": "2028-05-06T13:22:08Z"
   },
   {
+    "sha256": "A7EBD99E040E4334040B4D9609468C3FA709EF6FDCB847DBEF76350E925C5632",
+    "family": "Vidar",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Vidar. First seen: 2026-12-26T09:02:39Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T09:02:39Z",
+    "lastSeen": "2026-12-26T09:39:51Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T09:39:51Z"
+  },
+  {
     "sha256": "A7EF5FDB4C0D6861E7E1CAA15061CB5D69E462B9630339C5DFD0B06A0F06A99B",
     "family": "Vidar",
     "severity": "Critical",
@@ -199136,6 +201301,21 @@
     "lastSeen": "2026-05-21T14:35:47Z",
     "confidence": 0.95,
     "expiresUtc": "2027-11-20T14:35:47Z"
+  },
+  {
+    "sha256": "A80DA57A0AC4909870FCE87529370783BFFA239405FEB20C8F4AEA1D4B520DE9",
+    "family": "Unknown Stealer",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown Stealer. First seen: 2026-12-26T08:19:25Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T08:19:25Z",
+    "lastSeen": "2026-12-26T08:19:25Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T08:19:25Z"
   },
   {
     "sha256": "A812BB930C3DBD7738E8EB43B5113D0F6D12C41A37A2C69ECCE59F5310A083CA",
@@ -200084,6 +202264,21 @@
     "expiresUtc": "2028-05-10T09:27:11Z"
   },
   {
+    "sha256": "A90D5F7238BDD5C9B8B98E1DC92E8856B91FF1A1460AD258BA395A1E322BB8F1",
+    "family": "Unknown Stealer",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown Stealer. First seen: 2026-12-26T08:19:28Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T08:19:28Z",
+    "lastSeen": "2026-12-26T07:16:05Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T07:16:05Z"
+  },
+  {
     "sha256": "A90FB8EFBEE06569D060DA96E840E2D5B99E5E91692E96DD5E86B947D802664C",
     "family": "Unknown malware",
     "severity": "Critical",
@@ -200578,6 +202773,21 @@
     "lastSeen": "2026-10-14T15:17:39Z",
     "confidence": 0.95,
     "expiresUtc": "2028-04-14T15:17:39Z"
+  },
+  {
+    "sha256": "A99324FF4C6D989BD5599A0F6EAF904AA521D2FA141989E2AF3DECEF9F573E77",
+    "family": "AMOS",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: AMOS. First seen: 2026-12-26T00:31:53Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T00:31:53Z",
+    "lastSeen": "2026-12-26T00:31:53Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T00:31:53Z"
   },
   {
     "sha256": "A995ADAFFDADEEA2A3E087910F65433D135BB9A47D46A3D901DDA31D7C1E0D3F",
@@ -204363,6 +206573,21 @@
     "expiresUtc": "2028-06-16T16:32:42Z"
   },
   {
+    "sha256": "AD961B8F57514907A08A679DB56202B53069DA8BFCC558C309A96338A403B119",
+    "family": "Unknown malware",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown malware. First seen: 2026-12-26T08:21:10Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T08:21:10Z",
+    "lastSeen": "2026-12-26T08:21:10Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T08:21:10Z"
+  },
+  {
     "sha256": "AD9D419B502598087DCFA912794C181CBA3C244A06F688E09EB8B17380D712EE",
     "family": "Mirai",
     "severity": "Critical",
@@ -204931,6 +207156,21 @@
     "lastSeen": "2025-12-16T10:40:14Z",
     "confidence": 0.95,
     "expiresUtc": "2027-06-17T10:40:14Z"
+  },
+  {
+    "sha256": "AE3DF6441EF60524AFD2BD955333CC0BCC97AF2955DC032B29F2F8B18F139C95",
+    "family": "Meterpreter",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Meterpreter. First seen: 2026-12-26T08:42:34Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T08:42:34Z",
+    "lastSeen": "2026-12-26T08:42:34Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T08:42:34Z"
   },
   {
     "sha256": "AE3F96E518BBFD20EFA5C3116D803F8424B03FBF01802FFF79955DBA6F6DC541",
@@ -205908,6 +208148,21 @@
     "expiresUtc": "2028-03-05T01:13:00Z"
   },
   {
+    "sha256": "AF3B2EFEFD0D7A31CE7E61E37E1E6EF5640A2EE99DCDE0EFF1FA63CB09E4E721",
+    "family": "AMOS",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: AMOS. First seen: 2026-12-26T05:26:21Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T05:26:21Z",
+    "lastSeen": "2026-12-26T05:26:21Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T05:26:21Z"
+  },
+  {
     "sha256": "AF3CA9C9D5F96BE03FDF8B4D1D43F3DAA9AA0260E24827ABCAC57DF4B191AE58",
     "family": "Mirai",
     "severity": "Critical",
@@ -206701,6 +208956,21 @@
     "lastSeen": "2026-12-12T12:26:50Z",
     "confidence": 1.0,
     "expiresUtc": "2028-06-12T12:26:50Z"
+  },
+  {
+    "sha256": "AFF57864EEFC4509568AF285B93B677E96ED6DE7D1DDD95BC336963EFA3D5BC1",
+    "family": "Unknown Stealer",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown Stealer. First seen: 2026-12-26T08:21:21Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T08:21:21Z",
+    "lastSeen": "2026-12-26T08:21:21Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T08:21:21Z"
   },
   {
     "sha256": "AFFA4BFD689FE7751C4BEFD4CB905A25EFC55EFF0305981206E9E140799680F9",
@@ -208803,6 +211073,21 @@
     "expiresUtc": "2028-06-12T16:35:50Z"
   },
   {
+    "sha256": "B21B0AA6F9D174872B48FF695D6E6A8575292AFF8663C342951C5281E18B8793",
+    "family": "Unknown malware",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown malware. First seen: 2026-12-25T15:12:29Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-25T15:12:29Z",
+    "lastSeen": "2026-12-25T15:12:29Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-25T15:12:29Z"
+  },
+  {
     "sha256": "B21C2DFB0A532B373F7CF84239C6722CCEC20B65E6CC25D0B53E75224CBA5954",
     "family": "Prometei",
     "severity": "Critical",
@@ -209598,6 +211883,21 @@
     "lastSeen": "2026-12-15T15:34:28Z",
     "confidence": 0.95,
     "expiresUtc": "2028-06-15T15:34:28Z"
+  },
+  {
+    "sha256": "B2CD84240E165D8B2959F3B940EB59B049718819385CE24D9B06ABC138A8302A",
+    "family": "AMOS",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: AMOS. First seen: 2026-12-26T08:20:32Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T08:20:32Z",
+    "lastSeen": "2026-12-26T08:20:32Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T08:20:32Z"
   },
   {
     "sha256": "B2CE340BB714319B1E848AD5A3E37986C9724CDD499771670359F7EB69C88A56",
@@ -211476,6 +213776,21 @@
     "expiresUtc": "2028-06-14T16:31:16Z"
   },
   {
+    "sha256": "B4CB89DF0AAA03AEA57A4D91359C6A2CE6034B9ECC0C8D36F381E79D9B2B435C",
+    "family": "XMRIG",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: XMRIG. First seen: 2026-12-26T12:10:46Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T12:10:46Z",
+    "lastSeen": "2026-12-26T12:10:46Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T12:10:46Z"
+  },
+  {
     "sha256": "B4CCB9A6777345F874A1847D8CECF3BCB374DD6A234BFA4FA4742C19C145C633",
     "family": "AgentTesla",
     "severity": "Critical",
@@ -211955,6 +214270,21 @@
     "lastSeen": "2026-05-05T11:07:31Z",
     "confidence": 0.95,
     "expiresUtc": "2027-11-04T11:07:31Z"
+  },
+  {
+    "sha256": "B54465FFABCD0853702C2D7CD055A3909FCB83CBE632F6FD70F8E7C0D01C600D",
+    "family": "Recent",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Recent. First seen: 2026-12-26T08:45:09Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T08:45:09Z",
+    "lastSeen": "2026-12-26T08:45:09Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T08:45:09Z"
   },
   {
     "sha256": "B54A14684F62987E71A836D207B83DB7EEEEA2672B4D1A7C67C2BA42901B06C4",
@@ -213158,6 +215488,21 @@
     "expiresUtc": "2027-11-19T18:08:42Z"
   },
   {
+    "sha256": "B684D45C7A13716AE7B4C07FAFF9F2702CE982FAAD67F78ED2BE9DD9BCDEFF60",
+    "family": "Mirai",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Mirai. First seen: 2026-12-26T08:56:04Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T08:56:04Z",
+    "lastSeen": "2026-12-26T08:56:04Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T08:56:04Z"
+  },
+  {
     "sha256": "B68F609B6BD05DEA7CBC9BFF90B40ECBB677D678B4A498813DEA323E12B21F7B",
     "family": "XWorm",
     "severity": "Critical",
@@ -213201,6 +215546,21 @@
     "lastSeen": "2026-11-11T07:27:08Z",
     "confidence": 0.95,
     "expiresUtc": "2028-05-12T07:27:08Z"
+  },
+  {
+    "sha256": "B6940BBB7403EA159D45F05DD98B70D1BBB303122A282330861C772E865306ED",
+    "family": "Mirai",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Mirai. First seen: 2026-12-26T09:46:25Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T09:46:25Z",
+    "lastSeen": "2026-12-26T09:46:25Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T09:46:25Z"
   },
   {
     "sha256": "B694FE8D08C38605ECC975D1D6BE0E9FAB6C57876F6D92158D43B41EE4E7F688",
@@ -214163,6 +216523,21 @@
     "expiresUtc": "2028-06-03T10:08:13Z"
   },
   {
+    "sha256": "B7766594D284F957BFE9B90FF6C63B55377F031C61EEC4AF0B88ED33E96D4007",
+    "family": "AMOS",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: AMOS. First seen: 2026-12-26T00:33:37Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T00:33:37Z",
+    "lastSeen": "2026-12-26T00:33:37Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T00:33:37Z"
+  },
+  {
     "sha256": "B77B5B41D0CF85671B67BC47A969AB65CC5C9445C20606417275BC764525DB74",
     "family": "Unknown malware",
     "severity": "Critical",
@@ -214356,6 +216731,21 @@
     "lastSeen": "2026-12-13T19:35:46Z",
     "confidence": 0.8,
     "expiresUtc": "2028-06-13T19:35:46Z"
+  },
+  {
+    "sha256": "B7A3DDF9F0AF650081A59D9A392ABC300DCD5A477BB9815991AFB5F646ACF020",
+    "family": "Unknown Stealer",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown Stealer. First seen: 2026-12-26T08:19:38Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T08:19:38Z",
+    "lastSeen": "2026-12-26T08:19:38Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T08:19:38Z"
   },
   {
     "sha256": "B7A796509A50129A445B34F694DFB27587FEC8BB1D044350F8560AD59C49C470",
@@ -214883,6 +217273,21 @@
     "expiresUtc": "2028-06-21T15:47:28Z"
   },
   {
+    "sha256": "B82EFD4996E7A8D573A01CB40EEB04DED3DA7E611B049CCE578B4E4B3EDA8739",
+    "family": "Mirai",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Mirai. First seen: 2026-12-26T09:21:11Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T09:21:11Z",
+    "lastSeen": "2026-12-26T09:21:11Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T09:21:11Z"
+  },
+  {
     "sha256": "B82F9E8DB8498F52FE986A31ACC6EC7BA2DE38C4C7A1AA69F043F577497D87E0",
     "family": "GuLoader",
     "severity": "Critical",
@@ -215211,6 +217616,21 @@
     "lastSeen": "2026-12-14T02:39:04Z",
     "confidence": 0.8,
     "expiresUtc": "2028-06-14T02:39:04Z"
+  },
+  {
+    "sha256": "B86642918B585ECDE319EE84DBD97AA6CA59B87103D38B5F88B7326C11890EA8",
+    "family": "Unknown Stealer",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown Stealer. First seen: 2026-12-26T08:19:33Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T08:19:33Z",
+    "lastSeen": "2026-12-26T08:19:33Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T08:19:33Z"
   },
   {
     "sha256": "B869D1FEB58561FBFFB90F266DEB187F92C4358643DF6C4B5BE3E2A672881E89",
@@ -215901,6 +218321,21 @@
     "lastSeen": "2026-11-26T06:40:07Z",
     "confidence": 0.95,
     "expiresUtc": "2028-05-27T06:40:07Z"
+  },
+  {
+    "sha256": "B906F50797D01E47D642B0EC4AD136C622600D40AB681E38C16245DD1DEBD745",
+    "family": "AMOS",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: AMOS. First seen: 2026-12-26T01:02:16Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T01:02:16Z",
+    "lastSeen": "2026-12-26T01:02:16Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T01:02:16Z"
   },
   {
     "sha256": "B90A9744B36EE6A1F179374B4B83DC6C888D02407FA76669535EA7F742707B08",
@@ -217028,6 +219463,21 @@
     "expiresUtc": "2028-05-04T06:44:32Z"
   },
   {
+    "sha256": "BA16C14299AED4A6D9B3FA6018C81814297ECEE96C4DF2FD8EF085C5C31976A3",
+    "family": "Unknown Stealer",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown Stealer. First seen: 2026-12-26T08:19:24Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T08:19:24Z",
+    "lastSeen": "2026-12-26T08:19:24Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T08:19:24Z"
+  },
+  {
     "sha256": "BA1BD66C836037E872CB10EA0C74F37D75A5F1B6C88F0E194941DAFB25B7EF91",
     "family": "GuLoader",
     "severity": "Critical",
@@ -217056,6 +219506,21 @@
     "lastSeen": "2026-12-08T22:35:58Z",
     "confidence": 0.8,
     "expiresUtc": "2028-06-08T22:35:58Z"
+  },
+  {
+    "sha256": "BA20980D391779AB1171689A89DA996BA745291FE3910E7A95BBEAD7FA409B4D",
+    "family": "Recent",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Recent. First seen: 2026-12-26T08:49:26Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T08:49:26Z",
+    "lastSeen": "2026-12-26T08:49:26Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T08:49:26Z"
   },
   {
     "sha256": "BA29117B23832D7F8E82F4951D28385DE849BE29D528539FAA72D2A35AF7AA5E",
@@ -217326,6 +219791,21 @@
     "lastSeen": "2026-12-19T04:39:06Z",
     "confidence": 0.9,
     "expiresUtc": "2028-06-19T04:39:06Z"
+  },
+  {
+    "sha256": "BA79023F5BCEB19F63F4990E758415938A9DCEF0BD97F525290FAC9D1F846B0E",
+    "family": "Remo",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Remo. First seen: 2026-12-26T01:53:04Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T01:53:04Z",
+    "lastSeen": "2026-12-26T01:53:04Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T01:53:04Z"
   },
   {
     "sha256": "BA799633A2B5F6C44A840D68DC150519689EF13164E60D86627E0C2636191A4F",
@@ -218169,6 +220649,21 @@
     "expiresUtc": "2028-06-24T16:33:51Z"
   },
   {
+    "sha256": "BB36F18D94CFFB851220992C50EAF8C991E8AB03196E5C1E0EBDE26408460842",
+    "family": "Recent",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Recent. First seen: 2026-12-26T08:41:59Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T08:41:59Z",
+    "lastSeen": "2026-12-26T08:41:59Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T08:41:59Z"
+  },
+  {
     "sha256": "BB37D29B826B5F1E9BAB8CA848ED57590457AACB37525572F666A19B85B4D658",
     "family": "Unknown malware",
     "severity": "Critical",
@@ -218497,6 +220992,21 @@
     "lastSeen": "2026-11-25T11:24:46Z",
     "confidence": 0.95,
     "expiresUtc": "2028-05-26T11:24:46Z"
+  },
+  {
+    "sha256": "BB80FCDA47A95A8A1C98C12CB6DD79DDBDD455E3808A22A4B9AA117FB7B8FC5A",
+    "family": "Unknown Loader",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown Loader. First seen: 2026-12-26T12:10:09Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T12:10:09Z",
+    "lastSeen": "2026-12-26T12:10:09Z",
+    "confidence": 0.8,
+    "expiresUtc": "2028-06-26T12:10:09Z"
   },
   {
     "sha256": "BB81A5EE387BC3D37F087DC53CA836D76AC4AFACBBBF6FC6134110AB61EF3400",
@@ -220735,6 +223245,21 @@
     "expiresUtc": "2028-02-17T19:08:21Z"
   },
   {
+    "sha256": "BD87752779A0B7E3A482FC06615598520CAB8C6D9AE4BE724AE4E35C23D6E475",
+    "family": "AMOS",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: AMOS. First seen: 2026-12-26T00:37:57Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T00:37:57Z",
+    "lastSeen": "2026-12-26T00:37:57Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T00:37:57Z"
+  },
+  {
     "sha256": "BD8C11720B38730D252793461A7A1B26827AE459BF26752A0FCD5E0129FE4DDC",
     "family": "Stealc",
     "severity": "Critical",
@@ -221155,6 +223680,21 @@
     "expiresUtc": "2028-06-13T19:35:50Z"
   },
   {
+    "sha256": "BE0276A11929A40B9356AF1CF53EA24A3AE18EF7C6FBC71F2D9441A1A5AACBD7",
+    "family": "Unknown malware",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown malware. First seen: 2026-12-25T22:16:40Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-25T22:16:40Z",
+    "lastSeen": "2026-12-25T22:16:40Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-25T22:16:40Z"
+  },
+  {
     "sha256": "BE08ED233E93B4E202DECE08B7778D62976E5AE3E5D8DB9E7CA7E18B4D7BA9D9",
     "family": "HijackLoader",
     "severity": "Critical",
@@ -221243,6 +223783,21 @@
     "lastSeen": "2026-10-26T14:25:17Z",
     "confidence": 0.95,
     "expiresUtc": "2028-04-26T14:25:17Z"
+  },
+  {
+    "sha256": "BE2619C9DB9D447B9F2B44270B4C1787A2236DEF510145B0B89B6A5DD23121BB",
+    "family": "Recent",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Recent. First seen: 2026-12-26T10:07:09Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T10:07:09Z",
+    "lastSeen": "2026-12-26T10:09:49Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T10:09:49Z"
   },
   {
     "sha256": "BE2B79E22844D508B6EC2287CC91100879449AD655CC999AE2119511B7CD568F",
@@ -223782,6 +226337,21 @@
     "expiresUtc": "2028-05-05T08:32:12Z"
   },
   {
+    "sha256": "C0B8E91846727F9F873D422B7201BEAB0737ADD8EE866BEEA4FE9A938664568A",
+    "family": "AMOS",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: AMOS. First seen: 2026-12-26T04:26:32Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T04:26:32Z",
+    "lastSeen": "2026-12-26T04:26:32Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T04:26:32Z"
+  },
+  {
     "sha256": "C0B9861AA16D84AF9060AA4F09BEE129E769978BBE4065C9EDFA90BE532D2778",
     "family": "Vidar",
     "severity": "Critical",
@@ -224383,6 +226953,21 @@
     "expiresUtc": "2028-05-10T08:37:06Z"
   },
   {
+    "sha256": "C142D37EE65767446864864821F3418A04234FCFCC51A0132E3C3AB43B8F9BDC",
+    "family": "Recent",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Recent. First seen: 2026-12-26T08:47:23Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T08:47:23Z",
+    "lastSeen": "2026-12-26T08:47:23Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T08:47:23Z"
+  },
+  {
     "sha256": "C14945A7A9E078722CF5335448A7A25DD333FD28F80917DD9748C3E852D89251",
     "family": "Formbook",
     "severity": "Critical",
@@ -224546,6 +227131,21 @@
     "lastSeen": "2026-12-09T19:36:02Z",
     "confidence": 0.8,
     "expiresUtc": "2028-06-09T19:36:02Z"
+  },
+  {
+    "sha256": "C16EF9CF0F11917B37F4CCDD5136A4E09023CD2748E08A5F8760AAC656CA4585",
+    "family": "Unknown malware",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown malware. First seen: 2026-12-26T08:21:10Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T08:21:10Z",
+    "lastSeen": "2026-12-26T08:21:10Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T08:21:10Z"
   },
   {
     "sha256": "C16F3CB3616A33F9D129DEA1BEFE9421EE42CB132BABA1EF3BF65EFCF2B8BEB9",
@@ -225132,6 +227732,21 @@
     "lastSeen": "2026-11-19T16:19:57Z",
     "confidence": 0.95,
     "expiresUtc": "2028-05-20T16:19:57Z"
+  },
+  {
+    "sha256": "C20BC05274D6537CE50F5A10F5DDBC6FFC88809D2F8CA953B3B9741C2BCE2960",
+    "family": "AMOS",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: AMOS. First seen: 2026-12-26T01:11:15Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T01:11:15Z",
+    "lastSeen": "2026-12-26T01:11:15Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T01:11:15Z"
   },
   {
     "sha256": "C213E3639C4C441EABC2EFD45C20B63FD8E56F9B9B2704CB7DB098B7FDE3CCCE",
@@ -229220,6 +231835,21 @@
     "expiresUtc": "2028-06-20T07:47:52Z"
   },
   {
+    "sha256": "C63122EBAA2506E97EBF87428D098DB3F023841C119EFB21DDEC96228D8807C3",
+    "family": "Recent",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Recent. First seen: 2026-12-26T08:41:41Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T08:41:41Z",
+    "lastSeen": "2026-12-26T08:41:41Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T08:41:41Z"
+  },
+  {
     "sha256": "C6323AE670044A0369EC2BE3054C17F753DE6616F1B085D2CE005D9224CEDF53",
     "family": "Formbook",
     "severity": "Critical",
@@ -229488,6 +232118,21 @@
     "lastSeen": "2026-12-20T14:38:43Z",
     "confidence": 0.93,
     "expiresUtc": "2028-06-20T14:38:43Z"
+  },
+  {
+    "sha256": "C67C80D2989E3B3BE24A83A128B0EE9A6E9F9E669A5A3CE4E2D0875575705569",
+    "family": "Recent",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Recent. First seen: 2026-12-26T09:12:40Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T09:12:40Z",
+    "lastSeen": "2026-12-26T09:12:40Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T09:12:40Z"
   },
   {
     "sha256": "C67E406ACAAF1AB0793D09E28DE15D6AA5B2AD6BE5A4DAB732293316988356BF",
@@ -229818,6 +232463,21 @@
     "lastSeen": "2026-09-21T00:22:52Z",
     "confidence": 0.95,
     "expiresUtc": "2028-03-22T00:22:52Z"
+  },
+  {
+    "sha256": "C6E6C655995E157221AFA670A5692B476C8612CC640C7DFCBCB2589BC07A383A",
+    "family": "AMOS",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: AMOS. First seen: 2026-12-26T01:21:30Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T01:21:30Z",
+    "lastSeen": "2026-12-26T01:21:30Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T01:21:30Z"
   },
   {
     "sha256": "C6E71F53C93B14CB6693E4DDA71E372D1E040CE5A7124FDF796C1647B03E3A74",
@@ -231905,6 +234565,21 @@
     "expiresUtc": "2028-04-04T23:00:39Z"
   },
   {
+    "sha256": "C8E4C013DC3BD0D5E6E7AB4178AB0D55E02821B73C5FF505B02AF944F792BB98",
+    "family": "AMOS",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: AMOS. First seen: 2026-12-26T03:16:12Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T03:16:12Z",
+    "lastSeen": "2026-12-26T03:16:12Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T03:16:12Z"
+  },
+  {
     "sha256": "C8E4EEE2E668A34E83801978FD1834AD5FEF1D99F182B8BA1E1E76643F85E402",
     "family": "AgentTesla",
     "severity": "Critical",
@@ -233466,6 +236141,21 @@
     "lastSeen": "2026-11-02T13:38:59Z",
     "confidence": 0.95,
     "expiresUtc": "2028-05-03T13:38:59Z"
+  },
+  {
+    "sha256": "CA680B11C745266A661F2962AB7E0F6675FB0D5AFC42487FE1EA3984EEE1E9B1",
+    "family": "Recent",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Recent. First seen: 2026-12-26T08:47:15Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T08:47:15Z",
+    "lastSeen": "2026-12-26T08:47:15Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T08:47:15Z"
   },
   {
     "sha256": "CA7344E582BB532A76620C6032CA8B2F9D169E1B9BDE51FDE4058B9957916E1A",
@@ -235166,6 +237856,21 @@
     "expiresUtc": "2027-01-14T17:19:13Z"
   },
   {
+    "sha256": "CC6C285282641A647024042ABDCEC6B1D3690D7CB81834D73CC1C2994639BCE4",
+    "family": "Mirai",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Mirai. First seen: 2026-12-26T10:54:24Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T10:54:24Z",
+    "lastSeen": "2026-12-26T10:54:24Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T10:54:24Z"
+  },
+  {
     "sha256": "CC6F6E9ED69008189DDBD378FD9ABB42E97B9DF516A5DDE7CD2827C0F168DD3E",
     "family": "Stealc",
     "severity": "Critical",
@@ -236787,6 +239492,21 @@
     "expiresUtc": "2028-06-19T09:05:10Z"
   },
   {
+    "sha256": "CE2248A19F4B2EB3094D76837319F59D909E633BAA2C09E02CB5BB7E36BD5601",
+    "family": "Recent",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Recent. First seen: 2026-12-26T12:07:15Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T12:07:15Z",
+    "lastSeen": "2026-12-26T12:07:15Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T12:07:15Z"
+  },
+  {
     "sha256": "CE25E914E1BDC4E8569A2096F7EBF2E9790FA48325E8C3B90A46B8F51CC70D3A",
     "family": "Meterpreter",
     "severity": "Critical",
@@ -236831,6 +239551,21 @@
     "lastSeen": "2026-12-04T07:49:09Z",
     "confidence": 0.95,
     "expiresUtc": "2028-06-04T07:49:09Z"
+  },
+  {
+    "sha256": "CE2C46F207A575E150F74C47808D6F39180A3BCA90DBB449680895C7DFCEF0EC",
+    "family": "Recent",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Recent. First seen: 2026-12-26T08:42:45Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T08:42:45Z",
+    "lastSeen": "2026-12-26T08:42:45Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T08:42:45Z"
   },
   {
     "sha256": "CE2CCC15F0AC6EF2D70E30729B5B41C8C5E6CCECCA28E6212D33D6138A36EA1C",
@@ -237257,15 +239992,15 @@
     "family": "Unknown malware",
     "severity": "Critical",
     "class": "virus",
-    "evidence": "ThreatFox IOC: Unknown malware. First seen: 2026-12-25T12:35:03Z.",
+    "evidence": "ThreatFox IOC: Unknown malware. First seen: 2026-12-25T15:12:40Z.",
     "source": "ThreatFox",
     "sources": [
       "ThreatFox"
     ],
     "firstSeen": "2026-12-25T12:35:03Z",
-    "lastSeen": "2026-12-25T12:35:03Z",
+    "lastSeen": "2026-12-25T15:12:40Z",
     "confidence": 0.8,
-    "expiresUtc": "2028-06-25T12:35:03Z"
+    "expiresUtc": "2028-06-25T15:12:40Z"
   },
   {
     "sha256": "CEC9C7CC0FEFF6B35CD151EF62A5B7CA28780C0C19E4F0FCD217B30CC4FC2335",
@@ -237521,6 +240256,21 @@
     "lastSeen": "2026-12-11T00:32:12Z",
     "confidence": 0.95,
     "expiresUtc": "2028-06-11T00:32:12Z"
+  },
+  {
+    "sha256": "CEFDE9B88FA5BBFD02BB4D73FD56256B7FFE7F58F32EC2EA113CDD57195FF608",
+    "family": "ConnectWise",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: ConnectWise. First seen: 2026-12-26T11:21:36Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T11:21:36Z",
+    "lastSeen": "2026-12-26T11:21:36Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T11:21:36Z"
   },
   {
     "sha256": "CF019EA266E19509AD32CE7BC35D76070E11E66AF19F19AAA4B5B154F26C69D1",
@@ -238858,6 +241608,22 @@
     "expiresUtc": "2028-05-10T07:52:04Z"
   },
   {
+    "sha256": "D04D0E6BFC7968016D93607A65E4A029DF2072B96AD3DEB63308F4EB08D85B0E",
+    "family": "Unknown malware",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown malware. First seen: 2026-12-26T09:34:30Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "MalwareBazaar",
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T09:34:26Z",
+    "lastSeen": "2026-12-26T09:34:30Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T09:34:30Z"
+  },
+  {
     "sha256": "D050752E8481A1D63506F7B0522172425823905E44B3A5BEDCFD143732B06A39",
     "family": "Amadey",
     "severity": "Critical",
@@ -239368,6 +242134,21 @@
     "expiresUtc": "2028-06-08T15:06:57Z"
   },
   {
+    "sha256": "D097C5FB6FFA9048353700495638F96CA3CFADAF05CC7B9C24D133F0553ADB4C",
+    "family": "Mirai",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Mirai. First seen: 2026-12-26T09:46:47Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T09:46:47Z",
+    "lastSeen": "2026-12-26T09:46:47Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T09:46:47Z"
+  },
+  {
     "sha256": "D09DA9D3858388349C85E1321A9147E6C2A0B282985DE3D1B554B4B60A3972A5",
     "family": "Mirai",
     "severity": "Critical",
@@ -239832,6 +242613,21 @@
     "lastSeen": "2026-08-27T08:40:07Z",
     "confidence": 0.95,
     "expiresUtc": "2028-02-26T08:40:07Z"
+  },
+  {
+    "sha256": "D13494211238BCE5EC2D3007B3ADFBF496CDD659D6E779DCF536B3F4265DFCE8",
+    "family": "Recent",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Recent. First seen: 2026-12-26T08:42:04Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T08:42:04Z",
+    "lastSeen": "2026-12-26T08:42:04Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T08:42:04Z"
   },
   {
     "sha256": "D13A9719A6C79B07D6C03C8A6CC8E02C2AF096BA5E4BB4F63848A90D2FB485C0",
@@ -243421,6 +246217,21 @@
     "lastSeen": "2026-12-12T19:03:32Z",
     "confidence": 1.0,
     "expiresUtc": "2028-06-12T19:03:32Z"
+  },
+  {
+    "sha256": "D4CF17E1536496CB2A7BA609D904F89D080096B3C2335EC9F3B54BE98C062216",
+    "family": "Unknown Stealer",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown Stealer. First seen: 2026-12-26T08:21:20Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T08:21:20Z",
+    "lastSeen": "2026-12-26T08:21:20Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T08:21:20Z"
   },
   {
     "sha256": "D4D1F46EE0DCAC7BB04AC3689A85C3E9AFA4D21F0B96A1BA9CA1383476703ED3",
@@ -247431,6 +250242,21 @@
     "expiresUtc": "2028-06-08T20:36:25Z"
   },
   {
+    "sha256": "D902EBA5C2F059273EF63FA45B74B8649B0D63824ABEC33A5F82ADC746ACC0B5",
+    "family": "Mirai",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Mirai. First seen: 2026-12-26T08:49:19Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T08:49:19Z",
+    "lastSeen": "2026-12-26T08:49:19Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T08:49:19Z"
+  },
+  {
     "sha256": "D90317E0DD216972F6C772A33121D5E7FA82080B68BB01A8B2D0D4464D9ADA41",
     "family": "Unknown malware",
     "severity": "Critical",
@@ -248165,6 +250991,21 @@
     "lastSeen": "2026-11-24T08:31:04Z",
     "confidence": 0.95,
     "expiresUtc": "2028-05-25T08:31:04Z"
+  },
+  {
+    "sha256": "D9BD2A0F081083E4371273363216F6D43C300325AA54D9B010B0537AE9556727",
+    "family": "AMOS",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: AMOS. First seen: 2026-12-26T08:20:33Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T08:20:33Z",
+    "lastSeen": "2026-12-26T08:20:33Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T08:20:33Z"
   },
   {
     "sha256": "D9C0204DBCC8B2222EC070D4364DD92DEA069979A3C1F6A808D819E5EA7CDE77",
@@ -251182,6 +254023,21 @@
     "expiresUtc": "2028-06-08T20:36:26Z"
   },
   {
+    "sha256": "DCAE4C840BC63BEDE255841DB36928BA7D567638C34AC24A2EE8BE4FB349D3B7",
+    "family": "Recent",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Recent. First seen: 2026-12-26T08:41:46Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T08:41:46Z",
+    "lastSeen": "2026-12-26T08:41:46Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T08:41:46Z"
+  },
+  {
     "sha256": "DCB7E0A36279EF34714A8E2B81B047F2045D781A5D2C37036F34F2ED254BAA41",
     "family": "Unknown malware",
     "severity": "Critical",
@@ -251255,6 +254111,21 @@
     "lastSeen": "2026-12-03T08:28:40Z",
     "confidence": 0.95,
     "expiresUtc": "2028-06-03T08:28:40Z"
+  },
+  {
+    "sha256": "DCC6EC635BE1A6098E99CB0C8B990B5CD9F549168341E75965A2E074D735E37D",
+    "family": "Prometei",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Prometei. First seen: 2026-12-26T08:53:11Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T08:53:11Z",
+    "lastSeen": "2026-12-26T08:53:11Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T08:53:11Z"
   },
   {
     "sha256": "DCC8BBE470944952485750A908FC2805FAFE464429EF6BEA40ED0D1E55437BCA",
@@ -251467,6 +254338,21 @@
     "expiresUtc": "2028-05-12T14:13:38Z"
   },
   {
+    "sha256": "DCED29EB001E22B6FA1821E748BC108589CC6B90601D8CB25261D57062C1F294",
+    "family": "Unknown malware",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown malware. First seen: 2026-12-25T15:12:27Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-25T15:12:27Z",
+    "lastSeen": "2026-12-25T15:12:27Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-25T15:12:27Z"
+  },
+  {
     "sha256": "DCF0665EDA28593907148E42B296BFE7BD255027AC83C8E37CFA22DEB1A40016",
     "family": "Unknown malware",
     "severity": "Critical",
@@ -251600,6 +254486,21 @@
     "lastSeen": "2026-12-15T00:42:22Z",
     "confidence": 0.95,
     "expiresUtc": "2028-06-15T00:42:22Z"
+  },
+  {
+    "sha256": "DCFFD0144D8041F71DE5DF1F709D7CB6B4ACD1B6B06CEF4466959D27720401F3",
+    "family": "Recent",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Recent. First seen: 2026-12-26T10:01:47Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T10:01:47Z",
+    "lastSeen": "2026-12-26T10:18:03Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T10:18:03Z"
   },
   {
     "sha256": "DD01967FF9DA72221A0360151011F8E9BDBBB59D7CF2B05F257AE8593A6D02CA",
@@ -253418,6 +256319,21 @@
     "expiresUtc": "2028-03-23T07:42:02Z"
   },
   {
+    "sha256": "DEE97D49A75DB7DE110C24615662E15BA25B796D37F559C17A91E93EF49CC69C",
+    "family": "AMOS",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: AMOS. First seen: 2026-12-26T00:46:29Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T00:46:29Z",
+    "lastSeen": "2026-12-26T00:46:29Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T00:46:29Z"
+  },
+  {
     "sha256": "DEF0AAAA225924555A66D6EA802578461F7117DC1B759C6AA765C457BDA7FB8A",
     "family": "Amadey",
     "severity": "Critical",
@@ -254365,6 +257281,21 @@
     "expiresUtc": "2028-06-20T07:48:26Z"
   },
   {
+    "sha256": "DFADD64502F6401455EE73786DF4133863A7F3F7A91F02B803EED1DFF734CC25",
+    "family": "Recent",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Recent. First seen: 2026-12-26T08:45:47Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T08:45:47Z",
+    "lastSeen": "2026-12-26T08:45:47Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T08:45:47Z"
+  },
+  {
     "sha256": "DFB19C43B486627CA3FEC31DC85B61AE88DC0C1267477EEA4E58E99EDB87A19C",
     "family": "ValleyRAT",
     "severity": "Critical",
@@ -255249,6 +258180,21 @@
     "lastSeen": "2026-12-25T03:41:29Z",
     "confidence": 1.0,
     "expiresUtc": "2028-06-25T03:41:29Z"
+  },
+  {
+    "sha256": "E0AC1EF33794FF859D6A469A6D865990A65647D5B3E39B5FF419EE471070BBAD",
+    "family": "Unknown malware",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown malware. First seen: 2026-12-25T15:12:30Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-25T15:12:30Z",
+    "lastSeen": "2026-12-25T15:12:30Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-25T15:12:30Z"
   },
   {
     "sha256": "E0AF51CB8ED95D04A2B8E85FA7CB3D42D25BA46C6263ADFD84761E3D87B443F5",
@@ -256782,6 +259728,21 @@
     "expiresUtc": "2027-12-08T08:39:29Z"
   },
   {
+    "sha256": "E283317EB17B0A01419E9066A196A6FB7EA982B377BF7BEE3D30BE009DBBCF1C",
+    "family": "Mirai",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Mirai. First seen: 2026-12-26T11:54:12Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T11:54:12Z",
+    "lastSeen": "2026-12-26T11:54:12Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T11:54:12Z"
+  },
+  {
     "sha256": "E28825D93BA61C9E7E1C7B2CC31B32C7BE0482EC2EDAE0C3A54FC9F3CD483058",
     "family": "NetSupport",
     "severity": "Critical",
@@ -258014,6 +260975,21 @@
     "expiresUtc": "2028-06-23T11:48:29Z"
   },
   {
+    "sha256": "E3F1A3B413342A3BFDF977664940258A85F00165A69BB53AC2D4AE9508EDCA3B",
+    "family": "Recent",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Recent. First seen: 2026-12-26T08:45:13Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T08:45:13Z",
+    "lastSeen": "2026-12-26T08:45:13Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T08:45:13Z"
+  },
+  {
     "sha256": "E3F22EDBCB8CDC56E4DEC8E19DE1F399DE698A36303023D190718182412AD6EE",
     "family": "XWorm",
     "severity": "Critical",
@@ -258659,6 +261635,21 @@
     "expiresUtc": "2027-06-15T05:15:04Z"
   },
   {
+    "sha256": "E4EE1191DF2E0632E695223275D967B05FE7800E44320EABAF310A4B89E703EE",
+    "family": "Unknown Loader",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown Loader. First seen: 2026-12-26T12:10:08Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T12:10:08Z",
+    "lastSeen": "2026-12-26T12:10:08Z",
+    "confidence": 0.8,
+    "expiresUtc": "2028-06-26T12:10:08Z"
+  },
+  {
     "sha256": "E4F0156596F9040AB0149FECB336EEDD1A0CC03CC8D6361114BED0919BA21D95",
     "family": "Ghost RAT",
     "severity": "Critical",
@@ -258807,6 +261798,21 @@
     "lastSeen": "2026-03-26T13:25:09Z",
     "confidence": 0.95,
     "expiresUtc": "2027-09-25T13:25:09Z"
+  },
+  {
+    "sha256": "E50D19D266F44F62BC618820D86057FE5369555A310D8A0BAE4D8CE71542940F",
+    "family": "Unknown malware",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown malware. First seen: 2026-12-25T15:12:31Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-25T15:12:31Z",
+    "lastSeen": "2026-12-25T15:12:31Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-25T15:12:31Z"
   },
   {
     "sha256": "E50F275FC4997DB030CF603E38B89DBFD8BE6C17A15C756D175BBF9590ED6792",
@@ -259275,6 +262281,21 @@
     "expiresUtc": "2028-05-14T08:46:22Z"
   },
   {
+    "sha256": "E58CED046D29EAADDA14050E8956A924B4EFF0B0C3E20A4C2F89B1567DB2E8E9",
+    "family": "Unknown malware",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown malware. First seen: 2026-12-26T08:20:45Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T08:20:45Z",
+    "lastSeen": "2026-12-26T08:20:45Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T08:20:45Z"
+  },
+  {
     "sha256": "E58DDBC603A854788BD0C199E232D64C28AEA44782A8FD51D17CD7E1F5CB7A04",
     "family": "Stealc",
     "severity": "Critical",
@@ -259468,6 +262489,21 @@
     "lastSeen": "2026-03-31T13:26:09Z",
     "confidence": 0.95,
     "expiresUtc": "2027-09-30T13:26:09Z"
+  },
+  {
+    "sha256": "E5BC0428054541FC11AEE74C16D3495225777002A9A16B2D1B35E1547E15D1A6",
+    "family": "Mirai",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Mirai. First seen: 2026-12-26T08:47:04Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T08:47:04Z",
+    "lastSeen": "2026-12-26T08:47:04Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T08:47:04Z"
   },
   {
     "sha256": "E5C116FF578F17733A2002176A81487C23B905D5888970E5FF8A923A591B1433",
@@ -259950,6 +262986,21 @@
     "expiresUtc": "2028-06-17T16:28:06Z"
   },
   {
+    "sha256": "E6359489ADC7745FEAC99C51328D8F5E204F9ABBEAD5938171A04E6B59F8B142",
+    "family": "Recent",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Recent. First seen: 2026-12-26T09:13:14Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T09:13:14Z",
+    "lastSeen": "2026-12-26T09:13:14Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T09:13:14Z"
+  },
+  {
     "sha256": "E63B1551D0CA50555A1CDF1601C4E28552814A6705DFEDF0E375C8AAFB46E6F6",
     "family": "SocGholish",
     "severity": "Critical",
@@ -260415,6 +263466,21 @@
     "lastSeen": "2026-12-15T00:30:45Z",
     "confidence": 0.95,
     "expiresUtc": "2028-06-15T00:30:45Z"
+  },
+  {
+    "sha256": "E6C88AFFA59025323034D9AC48D7C3A6EC870F26D70D16F2B99827A25E243F00",
+    "family": "Unknown malware",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown malware. First seen: 2026-12-25T17:41:09Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-25T17:41:09Z",
+    "lastSeen": "2026-12-25T17:41:09Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-25T17:41:09Z"
   },
   {
     "sha256": "E6CB7B4BBDCCAE97F7F8B4DBA3420771EAF6357AAE238D9E3AA998DA50F2E7B6",
@@ -260913,6 +263979,21 @@
     "expiresUtc": "2028-02-03T08:41:34Z"
   },
   {
+    "sha256": "E73ABCACF37C72EF9DBB4C459A599A53BF3B21E1BAA77545B2E239F337DB643E",
+    "family": "Recent",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Recent. First seen: 2026-12-26T11:54:03Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T11:54:03Z",
+    "lastSeen": "2026-12-26T11:54:03Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T11:54:03Z"
+  },
+  {
     "sha256": "E742790EADC7A80702AF4FD9F09A9E5ACFE244D641C32AA182605B5FC7D84647",
     "family": "GuLoader",
     "severity": "Critical",
@@ -261331,6 +264412,21 @@
     "lastSeen": "2025-10-31T15:10:27Z",
     "confidence": 0.95,
     "expiresUtc": "2027-05-02T15:10:27Z"
+  },
+  {
+    "sha256": "E78F531964750BA6EDB18C63DDEAA947B50C586F268749D8D5955A8CB9BC3A5B",
+    "family": "Unknown Stealer",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown Stealer. First seen: 2026-12-26T08:19:35Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T08:19:35Z",
+    "lastSeen": "2026-12-26T08:19:35Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T08:19:35Z"
   },
   {
     "sha256": "E78F5CC5D6A3541A08C4F8D399DEEF99916ED21E905B2F0222D4595BB2DA9FDA",
@@ -264487,6 +267583,21 @@
     "expiresUtc": "2028-03-25T05:40:43Z"
   },
   {
+    "sha256": "EAA766BB4318DF8EF88EB5E69DAA58029EC1E2E1F0B24C06101B9918740D12C3",
+    "family": "Unknown Stealer",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown Stealer. First seen: 2026-12-26T08:19:31Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T08:19:31Z",
+    "lastSeen": "2026-12-26T07:09:33Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T07:09:33Z"
+  },
+  {
     "sha256": "EAAC99F76CA76E0239E3C8D73ED4106FDE88F0BD963731CA9D3080FE85DB3858",
     "family": "njrat",
     "severity": "Critical",
@@ -265041,6 +268152,21 @@
     "lastSeen": "2026-08-31T14:05:42Z",
     "confidence": 0.95,
     "expiresUtc": "2028-03-01T14:05:42Z"
+  },
+  {
+    "sha256": "EB2335EA6C970EE5BFD7CD267A1488C875E77D30CB329BD55CC252EB5E722DEE",
+    "family": "Unknown Loader",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown Loader. First seen: 2026-12-26T12:10:07Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T12:10:07Z",
+    "lastSeen": "2026-12-26T12:10:07Z",
+    "confidence": 0.8,
+    "expiresUtc": "2028-06-26T12:10:07Z"
   },
   {
     "sha256": "EB240B577B1C53A7072AD916030DE779F7B7A69CD49E38291750DE617F9C5D66",
@@ -266709,21 +269835,6 @@
     "expiresUtc": "2027-11-15T05:52:34Z"
   },
   {
-    "sha256": "ED0B15B82C2DBA6A4516C5A0F5268A95FD7FE8AEAD707272A096D8EF47DB92C0",
-    "family": "Amadey",
-    "severity": "Critical",
-    "class": "virus",
-    "evidence": "MalwareBazaar IOC: Amadey. First seen: 2025-06-26T04:48:29Z.",
-    "source": "MalwareBazaar",
-    "sources": [
-      "MalwareBazaar"
-    ],
-    "firstSeen": "2025-06-26T04:48:29Z",
-    "lastSeen": "2025-06-26T05:28:03Z",
-    "confidence": 0.95,
-    "expiresUtc": "2026-12-26T05:28:03Z"
-  },
-  {
     "sha256": "ED0B26555214DC2AF3FA7052E62A55D84B8AFA548374EA80F8B43F0F3E746ED5",
     "family": "NetSupport",
     "severity": "Critical",
@@ -267082,6 +270193,21 @@
     "lastSeen": "2026-11-18T08:05:13Z",
     "confidence": 0.95,
     "expiresUtc": "2028-05-19T08:05:13Z"
+  },
+  {
+    "sha256": "ED652B43259E00F71A53A760A1C681CE8962365629C132B2C5FB96C558D5A323",
+    "family": "Unknown Stealer",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown Stealer. First seen: 2026-12-26T08:19:38Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T08:19:38Z",
+    "lastSeen": "2026-12-26T08:19:38Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T08:19:38Z"
   },
   {
     "sha256": "ED657DA37C83D486A7457C062C30622EC38E3D31B9D59F523289C0A47A6CC108",
@@ -268241,6 +271367,21 @@
     "expiresUtc": "2027-01-04T13:45:24Z"
   },
   {
+    "sha256": "EEAC1E9CF27DC88311A2E1FF4959FEAADDB38C5B3C7F7220B90BB78E27338877",
+    "family": "Unknown Stealer",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown Stealer. First seen: 2026-12-26T08:19:27Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T08:19:27Z",
+    "lastSeen": "2026-12-26T07:16:05Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T07:16:05Z"
+  },
+  {
     "sha256": "EEAD9CF45643792D936B44FCF4A1EA67C2A6BD5F42387C5C11EFCEE26F1AB382",
     "family": "Recent",
     "severity": "Critical",
@@ -268374,6 +271515,21 @@
     "lastSeen": "2026-12-23T09:11:38Z",
     "confidence": 0.8,
     "expiresUtc": "2028-06-23T09:11:38Z"
+  },
+  {
+    "sha256": "EED2F464697C4E05E00575174E2586398E0C3EB25125DD7CADACAD936BD58C4C",
+    "family": "Unknown Stealer",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown Stealer. First seen: 2026-12-26T08:21:21Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T08:21:21Z",
+    "lastSeen": "2026-12-26T08:21:21Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T08:21:21Z"
   },
   {
     "sha256": "EED38CDD5E1CB46655F11FB5CA3D55D9ED9DF1E47EF63781CBDC0370D9DF5E22",
@@ -268720,6 +271876,21 @@
     "lastSeen": "2026-09-10T10:34:13Z",
     "confidence": 0.95,
     "expiresUtc": "2028-03-11T10:34:13Z"
+  },
+  {
+    "sha256": "EF53F6B0B9A1C24F0B710CC05322485C878ADACECD0505E964C4F166E15BFCFD",
+    "family": "AMOS",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: AMOS. First seen: 2026-12-26T00:36:40Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T00:36:40Z",
+    "lastSeen": "2026-12-26T00:36:40Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T00:36:40Z"
   },
   {
     "sha256": "EF5509F0AE6F49A3E047DB65D19E31FDFABF18E4AB505B2C57ED8BB004CB78C9",
@@ -269893,6 +273064,21 @@
     "expiresUtc": "2027-01-26T18:28:51Z"
   },
   {
+    "sha256": "F05C8C5E73430B0C714CDA6A86709EBA5759B1781024C301F5B7984BE1A96C7B",
+    "family": "Unknown Loader",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown Loader. First seen: 2026-12-26T12:10:10Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T12:10:10Z",
+    "lastSeen": "2026-12-26T12:10:10Z",
+    "confidence": 0.8,
+    "expiresUtc": "2028-06-26T12:10:10Z"
+  },
+  {
     "sha256": "F05CDC1B79B0AD1254B63F27488E5672C2BA267B538EEEDC3078B148C3AAD116",
     "family": "Unknown Loader",
     "severity": "Critical",
@@ -271048,6 +274234,21 @@
     "lastSeen": "2026-09-30T08:22:17Z",
     "confidence": 0.95,
     "expiresUtc": "2028-03-31T08:22:17Z"
+  },
+  {
+    "sha256": "F1846A58FFEE54268A45A3F1A6B8ED42B0F7E4B48BC94A1E2688483264C711EC",
+    "family": "Unknown malware",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown malware. First seen: 2026-12-26T00:48:30Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T00:48:30Z",
+    "lastSeen": "2026-12-26T00:48:30Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T00:48:30Z"
   },
   {
     "sha256": "F1848B6BA5D2C5D9A1B306193C92A72A2D7698B8FA76A4178DCD144B8F326B8A",
@@ -272234,6 +275435,21 @@
     "lastSeen": "2026-10-26T13:02:44Z",
     "confidence": 0.95,
     "expiresUtc": "2028-04-26T13:02:44Z"
+  },
+  {
+    "sha256": "F2FA478C316BBB343DD26CF997D95EC4F66C7AAF63F5258E68949CF29CBF9493",
+    "family": "Mirai",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Mirai. First seen: 2026-12-26T08:53:06Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T08:53:06Z",
+    "lastSeen": "2026-12-26T08:53:06Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T08:53:06Z"
   },
   {
     "sha256": "F30468FC388EA83FC8448148008E39A1C93CD9D97ADEF942EAC3BECA0B240DBD",
@@ -275883,6 +279099,21 @@
     "expiresUtc": "2027-04-29T13:16:41Z"
   },
   {
+    "sha256": "F6EC9264CE737020EFB307B91C382486AE3CFB1126246A0B7D96D4DE992D21CB",
+    "family": "Recent",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Recent. First seen: 2026-12-26T08:50:09Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T08:50:09Z",
+    "lastSeen": "2026-12-26T08:50:09Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T08:50:09Z"
+  },
+  {
     "sha256": "F6EEFCFCAC942D900A5FA1528A9EDD2BFC2EC31AC953556C39051099BFAC195F",
     "family": "Amadey",
     "severity": "Critical",
@@ -278338,12 +281569,13 @@
     "evidence": "ThreatFox IOC: Unknown RAT. First seen: 2026-12-25T09:35:53Z.",
     "source": "ThreatFox",
     "sources": [
+      "MalwareBazaar",
       "ThreatFox"
     ],
     "firstSeen": "2026-12-24T10:07:35Z",
-    "lastSeen": "2026-12-25T09:35:53Z",
+    "lastSeen": "2026-12-26T00:02:02Z",
     "confidence": 0.95,
-    "expiresUtc": "2028-06-25T09:35:53Z"
+    "expiresUtc": "2028-06-26T00:02:02Z"
   },
   {
     "sha256": "F91E1D24B25E0231DEA241938A1990362FA1E49D7F048BB91C036D2317161EAF",
@@ -278780,6 +282012,21 @@
     "lastSeen": "2026-09-13T17:15:05Z",
     "confidence": 0.95,
     "expiresUtc": "2028-03-14T17:15:05Z"
+  },
+  {
+    "sha256": "F9AC93077F0F4EA3D049BEDBD7890CF7DFF27CE1BDBD1C49A29FE62606544C31",
+    "family": "Recent",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Recent. First seen: 2026-12-26T08:42:01Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T08:42:01Z",
+    "lastSeen": "2026-12-26T08:42:01Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T08:42:01Z"
   },
   {
     "sha256": "F9AD12962ADA04F464F24372E71496B9CBFA7E1CF62926196B0F75CD5102D7F6",
@@ -281081,6 +284328,21 @@
     "expiresUtc": "2027-02-26T07:28:52Z"
   },
   {
+    "sha256": "FBD1C0984695DBE37F35C96A052BAA8BC867910782930971F06A4F0299993F77",
+    "family": "AMOS",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: AMOS. First seen: 2026-12-26T01:00:28Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T01:00:28Z",
+    "lastSeen": "2026-12-26T01:00:28Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T01:00:28Z"
+  },
+  {
     "sha256": "FBD2AD52506F575D2F7F28FC9A3666905A0F1FF108786F83B07F02AF84B603C5",
     "family": "Unknown Loader",
     "severity": "Critical",
@@ -281379,6 +284641,21 @@
     "lastSeen": "2026-05-12T19:39:43Z",
     "confidence": 0.95,
     "expiresUtc": "2027-11-11T19:39:43Z"
+  },
+  {
+    "sha256": "FC196326CCAA5D9BE311CF3A2AD4A373BACA6EA13983D2EF2B22FC6161A5D1BB",
+    "family": "CatStorm",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: CatStorm. First seen: 2026-12-26T08:49:07Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T08:49:07Z",
+    "lastSeen": "2026-12-26T08:49:07Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T08:49:07Z"
   },
   {
     "sha256": "FC1B1C4298FED6FB443A9CF32C7CE29C44F3E01B037511962E9FA87324E98A3D",
@@ -283739,6 +287016,21 @@
     "expiresUtc": "2027-11-19T18:29:06Z"
   },
   {
+    "sha256": "FEA7A17D58597E3308E740B78A2D31301AAD2246D71CF7B2BD7C4A485E1290E0",
+    "family": "Unknown Stealer",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "ThreatFox IOC: Unknown Stealer. First seen: 2026-12-26T08:19:25Z.",
+    "source": "ThreatFox",
+    "sources": [
+      "ThreatFox"
+    ],
+    "firstSeen": "2026-12-26T08:19:25Z",
+    "lastSeen": "2026-12-26T08:19:25Z",
+    "confidence": 1.0,
+    "expiresUtc": "2028-06-26T08:19:25Z"
+  },
+  {
     "sha256": "FEB418E7EEEABA19070B713F704ED4D5D68452B8DC854C7F8DCC4CAD61BC1A68",
     "family": "Pikabot",
     "severity": "Critical",
@@ -284549,6 +287841,21 @@
     "lastSeen": "2026-12-15T00:40:57Z",
     "confidence": 0.95,
     "expiresUtc": "2028-06-15T00:40:57Z"
+  },
+  {
+    "sha256": "FF8C18B562D2E6442C63DF3D8F01B21FDDFCA33FDF87E6980C81898D562B4BDD",
+    "family": "Mirai",
+    "severity": "Critical",
+    "class": "virus",
+    "evidence": "MalwareBazaar IOC: Mirai. First seen: 2026-12-26T08:53:08Z.",
+    "source": "MalwareBazaar",
+    "sources": [
+      "MalwareBazaar"
+    ],
+    "firstSeen": "2026-12-26T08:53:08Z",
+    "lastSeen": "2026-12-26T08:53:08Z",
+    "confidence": 0.95,
+    "expiresUtc": "2028-06-26T08:53:08Z"
   },
   {
     "sha256": "FF8D4E85AFC851F980F7227EBFDDCABF75926A6306D4355B1062F0070141C8EB",
